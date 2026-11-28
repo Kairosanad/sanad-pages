@@ -2,7 +2,7 @@
 <html lang="ar" dir="rtl" data-lang="ar">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title data-ar="سند (Sanad-POS) — نظام نقاط البيع والمخزون لمتاجر التجزئة" data-en="Sanad-POS — Point of sale and inventory for retail shops">Sanad-POS (سند) — Point of sale and inventory for retail shops | نظام نقاط البيع والمخزون</title>
 <meta name="description"
       content="Sanad-POS (سند): point of sale, per-branch inventory, reports and backups for retail shops. نظام نقاط بيع ومخزون وتقارير لمتاجر التجزئة بفرع أو عدة فروع."
@@ -25,7 +25,7 @@ html[data-lang="ar"] .en{display:none}
 html[data-lang="en"] .ar{display:none}
 html[lang="en"] h1,html[lang="en"] h2{font-family:Georgia,"Times New Roman",serif}
 a{color:var(--burg);text-underline-offset:3px}
-a:focus-visible,button:focus-visible{outline:3px solid var(--burg);outline-offset:3px;border-radius:4px}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--burg);outline-offset:3px;border-radius:4px}
 img{max-width:100%}
 .wrap{max-width:1040px;margin:0 auto;padding:0 24px}
 
@@ -37,10 +37,12 @@ img{max-width:100%}
 .nav{display:flex;align-items:center;gap:20px;font-size:15px}
 .nav a{text-decoration:none;font-weight:600}
 .nav a:hover{text-decoration:underline}
+.nav .btn{padding:6px 20px;font-size:15px}
+.nav .btn:hover{text-decoration:none}
 .lang-btn{font:inherit;font-size:15px;color:var(--burg);background:transparent;border:1.5px solid var(--burg);border-radius:999px;padding:3px 16px;cursor:pointer}
 .lang-btn:hover{background:var(--burg);color:#fff}
 
-/* legal documents */
+/* legal documents (shared with privacy/terms) */
 .doc{max-width:760px;margin:0 auto;padding:48px 24px 72px}
 .doc h1{font-size:2rem;line-height:1.35;color:var(--burg);margin:0 0 6px}
 .doc .updated{color:var(--muted);font-size:.92rem;margin:0 0 24px}
@@ -66,12 +68,15 @@ th{color:var(--burg);font-weight:700}
 .hero .small{font-size:.95rem}
 .hero-art{display:flex;justify-content:center}
 .hero-art img{width:min(100%,250px);height:auto}
+.chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:0 0 4px}
+.chips li{background:var(--paper);border:1px solid var(--taupe);border-radius:999px;padding:1px 14px;font-size:.92rem;font-weight:600;line-height:1.9}
 .cta{display:flex;flex-wrap:wrap;gap:12px;margin:24px 0 16px}
-.btn{display:inline-block;padding:11px 28px;border-radius:999px;font-weight:700;text-decoration:none;border:1.5px solid transparent}
+.btn{display:inline-block;padding:11px 28px;border-radius:999px;font-weight:700;text-decoration:none;border:1.5px solid transparent;text-align:center}
 .btn.primary{background:var(--burg);color:#fff}
 .btn.primary:hover{background:#7a0a34}
 .btn.ghost{border-color:var(--green);color:var(--green)}
 .btn.ghost:hover{background:var(--green);color:var(--cream)}
+.btn.big{padding:14px 38px;font-size:1.08rem}
 .section{padding:40px 0}
 .section>h2{font-size:1.6rem;margin:0 0 8px}
 .section>.lead{margin:0 0 24px;color:var(--muted);max-width:40em}
@@ -79,6 +84,46 @@ th{color:var(--burg);font-weight:700}
 .feat>div{border-top:1px solid var(--taupe);padding:18px 0 14px}
 .feat h3{margin:0 0 4px;font-size:1.08rem}
 .feat p{margin:0;color:var(--muted);font-size:.98rem;line-height:1.8}
+
+/* how it works */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin:0}
+.steps>div{border-top:3px solid var(--burg);padding-top:14px}
+.steps .n{display:inline-block;min-width:30px;height:30px;line-height:30px;text-align:center;border-radius:50%;background:var(--burg);color:#fff;font-weight:700;font-size:.95rem;margin-bottom:6px}
+.steps h3{margin:0 0 4px;font-size:1.08rem}
+.steps p{margin:0;color:var(--muted);font-size:.98rem;line-height:1.8}
+
+/* faq */
+.faq{max-width:760px}
+.faq details{border-top:1px solid var(--taupe);padding:2px 0}
+.faq details:last-child{border-bottom:1px solid var(--taupe)}
+.faq summary{cursor:pointer;font-weight:700;padding:12px 0;list-style:none;display:flex;justify-content:space-between;gap:16px;align-items:center}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--burg);font-size:1.4rem;line-height:1;flex:none}
+.faq details[open] summary::after{content:"\2212"}
+.faq details p{margin:0 0 14px;color:var(--muted)}
+
+/* screenshots + video + lightbox */
+.shots{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin:0}
+.shot{margin:0}
+.shot.big{grid-column:1/-1}
+.shot a{display:block;border:1px solid var(--taupe);border-radius:10px;overflow:hidden;background:var(--paper);box-shadow:0 6px 24px rgba(9,69,61,.10)}
+.shot img{display:block;width:100%;height:auto}
+.shot figcaption{margin:8px 2px 0;color:var(--muted);font-size:.95rem;line-height:1.7}
+.video{position:relative;aspect-ratio:16/9;max-width:860px;border-radius:10px;overflow:hidden;border:1px solid var(--taupe);background:#0b2e29}
+.video-poster{display:block;width:100%;height:100%}
+.video-poster img{display:block;width:100%;height:100%;object-fit:cover;opacity:.8}
+.video .play{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:78px;height:78px;border-radius:50%;background:var(--burg);box-shadow:0 4px 18px rgba(0,0,0,.3)}
+.video .play::before{content:"";position:absolute;top:50%;left:50%;transform:translate(-35%,-50%);border-style:solid;border-width:15px 0 15px 24px;border-color:transparent transparent transparent #fff}
+.video-poster:hover .play{background:#7a0a34}
+.video iframe{position:absolute;top:0;left:0;width:100%;height:100%;border:0}
+.video-link{margin:10px 0 0;font-size:.95rem}
+dialog#lb{border:0;padding:0;background:transparent;max-width:96vw;max-height:94vh;overflow:visible}
+dialog#lb::backdrop{background:rgba(9,40,35,.84)}
+.lb-scroll{overflow:auto;max-width:96vw;max-height:92vh;border-radius:10px;background:var(--cream)}
+#lb-img{display:block;width:min(1600px,max(96vw,1000px));height:auto}
+.lb-close{position:absolute;top:10px;right:22px;width:42px;height:42px;border-radius:50%;border:0;background:var(--burg);color:#fff;font-size:1.6rem;line-height:1;cursor:pointer}
+.lb-close:hover{background:#7a0a34}
+
 .callout{background:var(--paper);border:1px solid var(--taupe);border-radius:8px;padding:26px 28px;max-width:760px}
 .callout h2{margin:0 0 8px;font-size:1.3rem}
 .callout p{margin:0 0 10px}
@@ -88,14 +133,23 @@ th{color:var(--burg);font-weight:700}
 .foot .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center;justify-content:space-between}
 .foot nav{display:flex;flex-wrap:wrap;gap:8px 22px}
 
+/* sticky WhatsApp bar (mobile only) */
+.sticky-wa{display:none}
+
 @media(max-width:720px){
   .hero{grid-template-columns:1fr;gap:24px;padding-top:36px}
   .hero-art{order:-1}.hero-art img{width:110px}
   .hero h1{font-size:1.9rem}
   .feat{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr;gap:20px}
+  .shots{grid-template-columns:1fr}
   .toc ol{columns:1}
   .doc h1{font-size:1.65rem}
   .nav a.hide-sm{display:none}
+  .hero .cta .btn{flex:1 1 100%}
+  body{padding-bottom:calc(84px + env(safe-area-inset-bottom,0px))}
+  .sticky-wa{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:50;padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));background:var(--paper);border-top:1px solid var(--taupe);box-shadow:0 -4px 16px rgba(9,69,61,.12)}
+  .sticky-wa .btn{flex:1;padding:13px 20px;font-size:1.05rem}
 }
 @media(prefers-reduced-motion:no-preference){.btn,.lang-btn{transition:background .15s,color .15s}}
 </style>
@@ -141,11 +195,32 @@ th{color:var(--burg);font-weight:700}
       cur = cur === 'ar' ? 'en' : 'ar';
       try { localStorage.setItem(KEY, cur); } catch (e) {}
       apply(cur);
+      try { if (window.clarity) clarity('set', 'lang', cur); } catch (e) {}
     });
   });
 })();
 </script>
 <noscript><style>html[data-lang] .ar,html[data-lang] .en{display:revert!important}#lang-btn{display:none}</style></noscript>
+
+<!-- ============ Analytics: Meta Pixel + Microsoft Clarity ============
+     استبدل القيمتين اللي تحت بس. لو سيبتهم PIXEL_ID_HERE / CLARITY_ID_HERE
+     التتبّع بيتقفل لوحده والصفحة تشتغل عادي. -->
+<script>
+(function () {
+  var PIXEL_ID = 'PIXEL_ID_HERE';
+  var CLARITY_ID = 'CLARITY_ID_HERE';
+
+  if (PIXEL_ID.indexOf('_HERE') === -1) {
+    !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', PIXEL_ID);
+    fbq('track', 'PageView');
+  }
+
+  if (CLARITY_ID.indexOf('_HERE') === -1) {
+    (function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src='https://www.clarity.ms/tag/'+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,'clarity','script',CLARITY_ID);
+  }
+})();
+</script>
 </head>
 <body>
 
@@ -159,6 +234,7 @@ th{color:var(--burg);font-weight:700}
     <nav class="nav">
       <a class="hide-sm" href="privacy.html"><span class="ar">الخصوصية</span><span class="en">Privacy</span></a>
       <a class="hide-sm" href="terms.html"><span class="ar">الشروط</span><span class="en">Terms</span></a>
+      <a class="btn primary hide-sm" href="https://wa.me/201119638778" data-wa data-place="header" target="_blank" rel="noopener"><span class="ar">كلمنا على واتساب</span><span class="en">WhatsApp us</span></a>
       <button id="lang-btn" class="lang-btn" type="button" aria-label="Switch to English">English</button>
     </nav>
   </div>
@@ -170,25 +246,76 @@ th{color:var(--burg);font-weight:700}
   <section class="hero">
     <div>
       <div class="ar" lang="ar">
-        <h1>نقطة بيع ومخزون وتقارير لمحلك، بفرع واحد أو عدة فروع</h1>
+        <h1>نظام كاشير وإدارة لمحلك، بفرع واحد أو عدة فروع</h1>
         <p>سند نظام ويب لمتاجر التجزئة. تبيع، وتتابع المخزون لكل فرع، وتشوف حسابات اليوم من أي جهاز.</p>
+        <ul class="chips">
+          <li>تجربة 14 يوم</li>
+          <li>يكمّل البيع بدون إنترنت</li>
+          <li>عربي وإنجليزي</li>
+          <li>فروع متعددة</li>
+          <li>اشتراك سنوي</li>
+        </ul>
       </div>
       <div class="en" lang="en">
         <h1>Point of sale, inventory and reports for your shop — one branch or many</h1>
         <p>Sanad is a web-based system for retail shops. Sell, track stock branch by branch, and check the day's numbers from any device.</p>
+        <ul class="chips">
+          <li>14-day trial</li>
+          <li>Keeps selling offline</li>
+          <li>Arabic and English</li>
+          <li>Multiple branches</li>
+          <li>Annual subscription</li>
+        </ul>
       </div>
       <div class="cta">
-        <a class="btn primary" href="#contact"><span class="ar">تواصل معنا</span><span class="en">Contact us</span></a>
+        <a class="btn primary big" href="https://wa.me/201119638778" data-wa data-place="hero" target="_blank" rel="noopener"><span class="ar">كلمنا على واتساب</span><span class="en">Message us on WhatsApp</span></a>
+        <a class="btn ghost big" href="#features"><span class="ar">شوف المميزات</span><span class="en">See what it does</span></a>
       </div>
-      <p class="small ar" lang="ar">الحسابات يُنشئها فريق سند بعد الاتفاق مع صاحب المتجر، ولا يوجد تسجيل ذاتي. للاشتراك أو التجربة أو أي استفسار، تواصل معنا بالطريقة الأنسب لك من وسائل التواصل أسفل الصفحة.</p>
-      <p class="small en" lang="en">Accounts are created by the Sanad team after an agreement with the shop owner; there is no self-registration. To subscribe, try Sanad or ask anything, reach us whichever way suits you best — the contact options are at the bottom of the page.</p>
+      <p class="small ar" lang="ar">الحسابات يُنشئها فريق سند بعد الاتفاق مع صاحب المتجر، ولا يوجد تسجيل ذاتي.</p>
+      <p class="small en" lang="en">Accounts are created by the Sanad team after an agreement with the shop owner; there is no self-registration.</p>
     </div>
     <div class="hero-art">
       <img src="brand/logo-mark.png" alt="" width="250" height="269">
     </div>
   </section>
 
-  <section class="section" aria-labelledby="feat-h">
+  <section class="section" id="screens" aria-labelledby="sc-h">
+    <h2 id="sc-h"><span class="ar">شوف سند وهو شغال</span><span class="en">See Sanad at work</span></h2>
+    <p class="lead ar" lang="ar">لقطات حقيقية من النظام. اضغط على أي صورة لتكبيرها.</p>
+    <p class="lead en" lang="en">Real screenshots from the system. Tap any image to enlarge it.</p>
+    <div class="shots">
+      <figure class="shot big">
+        <a href="brand/shot-pos.webp" data-zoom target="_blank" rel="noopener"><img src="brand/shot-pos.webp" width="1600" height="912" alt="شاشة البيع في سند / Sanad point-of-sale screen"></a>
+        <figcaption><span class="ar">شاشة البيع: أصناف الفرع، السلة، الخصم التلقائي من العروض، وطرق الدفع.</span><span class="en">The sales screen: branch items, basket, automatic offer discounts, and payment methods.</span></figcaption>
+      </figure>
+      <figure class="shot">
+        <a href="brand/shot-dashboard.webp" data-zoom target="_blank" rel="noopener"><img src="brand/shot-dashboard.webp" width="1600" height="956" loading="lazy" alt="لوحة المبيعات والأرباح في سند / Sanad sales and profit dashboard"></a>
+        <figcaption><span class="ar">المبيعات والربح والمصروفات والمرتجعات في شاشة واحدة.</span><span class="en">Sales, profit, expenses and returns on one screen.</span></figcaption>
+      </figure>
+      <figure class="shot">
+        <a href="brand/shot-cash.webp" data-zoom target="_blank" rel="noopener"><img src="brand/shot-cash.webp" width="1600" height="956" loading="lazy" alt="الكاش المتوقع في الدرج وأداء الكاشيرز / Expected drawer cash and cashier performance"></a>
+        <figcaption><span class="ar">الكاش المتوقع في الدرج، وتسوية الكاش، وأعلى الكاشيرز مبيعًا.</span><span class="en">Expected cash in the drawer, the cash reconciliation, and top cashiers by sales.</span></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="how" aria-labelledby="how-h">
+    <h2 id="how-h"><span class="ar">إزاي تبدأ</span><span class="en">How to get started</span></h2>
+    <p class="lead ar" lang="ar">تلات خطوات، وكلها بتتم معانا.</p>
+    <p class="lead en" lang="en">Three steps, and we handle all of them with you.</p>
+    <div class="steps ar" lang="ar">
+      <div><span class="n">1</span><h3>تتواصل معنا</h3><p>كلمنا على واتساب وقولنا عن محلك: كام فرع وكام شخص بيشتغل.</p></div>
+      <div><span class="n">2</span><h3>نتفق</h3><p>نرد على أسئلتك ونفعّل لك فترة التجربة.</p></div>
+      <div><span class="n">3</span><h3>نجهّز حسابك</h3><p>فريق سند ينشئ الحساب ويبعتلك رابط التفعيل، وإنت تحدد الباسورد بنفسك.</p></div>
+    </div>
+    <div class="steps en" lang="en">
+      <div><span class="n">1</span><h3>Message us</h3><p>Tell us about your shop on WhatsApp: how many branches and how many people work there.</p></div>
+      <div><span class="n">2</span><h3>Agree on the plan</h3><p>We answer your questions and set up your trial.</p></div>
+      <div><span class="n">3</span><h3>We set up your account</h3><p>The Sanad team creates the account and sends you an activation link, and you choose your own password.</p></div>
+    </div>
+  </section>
+
+  <section class="section" id="features" aria-labelledby="feat-h">
     <h2 id="feat-h"><span class="ar">ماذا يقدّم سند</span><span class="en">What Sanad does</span></h2>
     <div class="feat ar" lang="ar">
       <div><h3>نقطة بيع سريعة</h3><p>بيع بالباركود، مع خصومات وعروض تلقائية، وطباعة إيصال للعميل.</p></div>
@@ -216,6 +343,51 @@ th{color:var(--burg);font-weight:700}
     </div>
   </section>
 
+  <section class="section" id="video" aria-labelledby="v-h">
+    <h2 id="v-h"><span class="ar">اتعلّم السيستم من الفيديو</span><span class="en">Learn the system from the video</span></h2>
+    <p class="lead ar" lang="ar">فيديو بيشرح سند من الأول للآخر، لو عايز تشوف كل حاجة قبل ما تتواصل معانا.</p>
+    <p class="lead en" lang="en">A video that walks through Sanad from start to finish, if you want to see everything before you contact us.</p>
+    <div class="video" id="yt" data-id="TVxB02lwr6Y">
+      <a class="video-poster" href="https://youtu.be/TVxB02lwr6Y" target="_blank" rel="noopener" aria-label="تشغيل الفيديو / Play the video">
+        <img src="brand/shot-pos.webp" alt="" width="1600" height="912" loading="lazy">
+        <span class="play" aria-hidden="true"></span>
+      </a>
+    </div>
+    <p class="video-link"><a href="https://youtu.be/TVxB02lwr6Y" data-track="YouTubeClick" target="_blank" rel="noopener"><span class="ar">افتح الفيديو على يوتيوب</span><span class="en">Open the video on YouTube</span></a></p>
+  </section>
+
+  <section class="section" id="faq" aria-labelledby="faq-h">
+    <h2 id="faq-h"><span class="ar">أسئلة شائعة</span><span class="en">Common questions</span></h2>
+    <div class="faq ar" lang="ar">
+      <details><summary>في تجربة؟</summary><p>أيوه، في تجربة 14 يوم. كلمنا على واتساب ونفعّل لك الحساب.</p></details>
+      <details><summary>أقدر أسجّل وأبدأ بنفسي؟</summary><p>لا. الحسابات بينشئها فريق سند بعد الاتفاق مع صاحب المحل، وبعدها بيوصلك رابط تفعيل تحدد منه الباسورد بنفسك.</p></details>
+      <details><summary>بيشتغل على أنهي أجهزة؟</summary><p>على أي جهاز فيه متصفح حديث: كمبيوتر أو تابلت أو موبايل. مفيش برنامج تنزّله.</p></details>
+      <details><summary>لو النت فصل في المحل؟</summary><p>البيع بالباركود بيكمّل عادي، والفواتير بتتّرفع لوحدها أول ما النت يرجع.</p></details>
+      <details><summary>الاشتراك إزاي؟</summary><p>الاشتراك سنوي. كلمنا على واتساب ونفهمك التفاصيل والسعر.</p></details>
+      <details><summary>بيانات كل فرع منفصلة؟</summary><p>أيوه. كل فرع له مخزونه وفواتيره، وصاحب المحل بيحدد صلاحيات كل موظف، وفيه نسخ احتياطي لبياناتك.</p></details>
+    </div>
+    <div class="faq en" lang="en">
+      <details><summary>Is there a trial?</summary><p>Yes, a 14-day trial. Message us on WhatsApp and we will set up your account.</p></details>
+      <details><summary>Can I sign up and start on my own?</summary><p>No. Accounts are created by the Sanad team after an agreement with the shop owner. You then receive an activation link where you choose your own password.</p></details>
+      <details><summary>Which devices does it run on?</summary><p>Any device with a modern browser: computer, tablet or phone. There is nothing to install.</p></details>
+      <details><summary>What if the internet drops in the shop?</summary><p>Selling by barcode carries on as normal, and invoices upload on their own once the internet is back.</p></details>
+      <details><summary>How does the subscription work?</summary><p>It is an annual subscription. Message us on WhatsApp and we will walk you through the details and the price.</p></details>
+      <details><summary>Is each branch's data kept separate?</summary><p>Yes. Each branch has its own stock and invoices, the shop owner sets what each team member can see, and your data is backed up.</p></details>
+    </div>
+  </section>
+
+  <section class="section" id="contact" aria-labelledby="c-h">
+    <h2 id="c-h"><span class="ar">تواصل معنا</span><span class="en">Get in touch</span></h2>
+    <p class="lead ar" lang="ar">للاشتراك أو التجربة أو أي استفسار، أسرع طريقة هي واتساب. وتقدر تتواصل بأي وسيلة تناسبك.</p>
+    <p class="lead en" lang="en">To subscribe, try Sanad, or ask anything, WhatsApp is the fastest way. You can also reach us whichever way suits you.</p>
+    <div class="cta">
+      <a class="btn primary big" href="https://wa.me/201119638778" data-wa data-place="contact" target="_blank" rel="noopener"><span class="ar">واتساب</span><span class="en">WhatsApp</span></a>
+      <a class="btn ghost" href="mailto:contact@sanad-pos.com" data-track="EmailClick">contact@sanad-pos.com</a>
+      <a class="btn ghost" href="https://www.facebook.com/Sanadpos.eg" data-track="FacebookClick" target="_blank" rel="noopener">Facebook</a>
+      <a class="btn ghost" href="https://www.instagram.com/sanadpos.eg/" data-track="InstagramClick" target="_blank" rel="noopener">Instagram</a>
+    </div>
+  </section>
+
   <section class="section" aria-labelledby="g-h">
     <div class="callout">
       <div class="ar" lang="ar">
@@ -231,18 +403,6 @@ th{color:var(--burg);font-weight:700}
     </div>
   </section>
 
-  <section class="section" id="contact" aria-labelledby="c-h">
-    <h2 id="c-h"><span class="ar">تواصل معنا</span><span class="en">Get in touch</span></h2>
-    <p class="lead ar" lang="ar">للاشتراك أو التجربة أو أي استفسار، تواصل معنا بأي وسيلة تناسبك.</p>
-    <p class="lead en" lang="en">To subscribe, try Sanad, or ask anything, reach us whichever way suits you.</p>
-    <div class="cta">
-      <a class="btn primary" href="https://wa.me/201119638778" target="_blank" rel="noopener"><span class="ar">واتساب</span><span class="en">WhatsApp</span></a>
-      <a class="btn ghost" href="mailto:contact@sanad-pos.com">contact@sanad-pos.com</a>
-      <a class="btn ghost" href="https://www.facebook.com/Sanadpos.eg" target="_blank" rel="noopener">Facebook</a>
-      <a class="btn ghost" href="https://www.instagram.com/sanadpos.eg/" target="_blank" rel="noopener">Instagram</a>
-    </div>
-  </section>
-
 </div>
 </main>
 
@@ -251,14 +411,128 @@ th{color:var(--burg);font-weight:700}
     <nav aria-label="Footer">
       <a href="privacy.html"><span class="ar">سياسة الخصوصية</span><span class="en">Privacy Policy</span></a>
       <a href="terms.html"><span class="ar">شروط الاستخدام</span><span class="en">Terms of Service</span></a>
-      <a href="mailto:contact@sanad-pos.com">contact@sanad-pos.com</a>
-      <a href="https://wa.me/201119638778" target="_blank" rel="noopener"><span class="ar">واتساب</span><span class="en">WhatsApp</span></a>
-      <a href="https://www.facebook.com/Sanadpos.eg" target="_blank" rel="noopener">Facebook</a>
-      <a href="https://www.instagram.com/sanadpos.eg/" target="_blank" rel="noopener">Instagram</a>
+      <a href="mailto:contact@sanad-pos.com" data-track="EmailClick">contact@sanad-pos.com</a>
+      <a href="https://wa.me/201119638778" data-wa data-place="footer" target="_blank" rel="noopener"><span class="ar">واتساب</span><span class="en">WhatsApp</span></a>
+      <a href="https://www.facebook.com/Sanadpos.eg" data-track="FacebookClick" target="_blank" rel="noopener">Facebook</a>
+      <a href="https://www.instagram.com/sanadpos.eg/" data-track="InstagramClick" target="_blank" rel="noopener">Instagram</a>
     </nav>
     <span>© 2026 Sanad-POS</span>
   </div>
 </footer>
+
+<dialog id="lb" aria-label="Screenshot / لقطة شاشة">
+  <div class="lb-scroll"><img id="lb-img" alt=""></div>
+  <button type="button" class="lb-close" aria-label="إغلاق / Close">&times;</button>
+</dialog>
+
+<div class="sticky-wa">
+  <a class="btn primary" href="https://wa.me/201119638778" data-wa data-place="sticky" target="_blank" rel="noopener"><span class="ar">كلمنا على واتساب</span><span class="en">Message us on WhatsApp</span></a>
+</div>
+
+<script>
+/* قياس الأحداث + رسالة واتساب جاهزة بمصدر الإعلان */
+(function () {
+  var NUM = '201119638778';
+
+  function safe(fn) { try { fn(); } catch (e) {} }
+  function fb(kind, name, params) { safe(function () { if (window.fbq) fbq(kind, name, params || {}); }); }
+  function cl(name) { safe(function () { if (window.clarity) clarity('event', name); }); }
+
+  // مصدر الزيارة من روابط الإعلان (utm_source / utm_content أو utm_campaign)
+  var ref = '';
+  safe(function () {
+    var p = new URLSearchParams(location.search);
+    var parts = [p.get('utm_source'), p.get('utm_content') || p.get('utm_campaign')];
+    ref = parts.filter(Boolean).join('_').toLowerCase().replace(/[^a-z0-9_-]/g, '').slice(0, 30);
+  });
+  safe(function () { if (window.clarity && ref) clarity('set', 'ad_ref', ref); });
+  safe(function () { if (window.clarity) clarity('set', 'lang', document.documentElement.lang); });
+
+  function waUrl() {
+    var en = document.documentElement.getAttribute('data-lang') === 'en';
+    var text;
+    if (ref) text = en ? "Hi, I saw the Sanad ad and I'd like to know more" : 'أهلاً، شفت إعلان سند وعايز أعرف أكتر';
+    else text = en ? "Hi, I'd like to know more about Sanad" : 'أهلاً، عايز أعرف أكتر عن سند';
+    if (ref) text += ' [' + ref + ']';
+    return 'https://wa.me/' + NUM + '?text=' + encodeURIComponent(text);
+  }
+
+  document.addEventListener('click', function (e) {
+    var a = e.target && e.target.closest ? e.target.closest('a') : null;
+    if (!a) return;
+
+    if (a.hasAttribute('data-wa')) {
+      var place = a.getAttribute('data-place') || 'unknown';
+      a.setAttribute('href', waUrl());
+      fb('track', 'Contact', { content_name: 'whatsapp_' + place });
+      cl('whatsapp_click');
+      safe(function () { if (window.clarity) clarity('set', 'wa_place', place); });
+      return;
+    }
+    var t = a.getAttribute('data-track');
+    if (t) { fb('trackCustom', t); cl(t); }
+  }, true);
+
+  // تكبير اللقطات
+  var lb = document.getElementById('lb');
+  if (lb && typeof lb.showModal === 'function') {
+    var li = document.getElementById('lb-img');
+    document.addEventListener('click', function (e) {
+      var a = e.target && e.target.closest ? e.target.closest('a[data-zoom]') : null;
+      if (!a) return;
+      e.preventDefault();
+      var im = a.querySelector('img');
+      li.src = a.getAttribute('href');
+      li.alt = im ? im.alt : '';
+      lb.showModal();
+      fb('trackCustom', 'ScreenshotZoom');
+      cl('screenshot_zoom');
+    });
+    lb.addEventListener('click', function (e) {
+      if (e.target === lb || (e.target.classList && e.target.classList.contains('lb-close'))) lb.close();
+    });
+  }
+
+  // الفيديو: بيتحمّل بس لما حد يضغط تشغيل
+  var yt = document.getElementById('yt');
+  if (yt) {
+    var poster = yt.querySelector('.video-poster');
+    if (poster) poster.addEventListener('click', function (e) {
+      e.preventDefault();
+      var f = document.createElement('iframe');
+      f.src = 'https://www.youtube-nocookie.com/embed/' + yt.getAttribute('data-id') + '?autoplay=1&rel=0';
+      f.title = 'Sanad tutorial video';
+      f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+      f.setAttribute('allowfullscreen', '');
+      f.setAttribute('referrerpolicy', 'strict-origin-when-cross-origin');
+      yt.innerHTML = '';
+      yt.appendChild(f);
+      fb('trackCustom', 'VideoPlay');
+      cl('video_play');
+    });
+  }
+
+  // أقسام اتشافت (مرة واحدة لكل قسم)
+  if ('IntersectionObserver' in window) {
+    var seen = {};
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (!en.isIntersecting) return;
+        var id = en.target.id;
+        if (seen[id]) return;
+        seen[id] = 1;
+        fb('track', 'ViewContent', { content_name: id });
+        cl('saw_' + id);
+        io.unobserve(en.target);
+      });
+    }, { threshold: 0.4 });
+    ['screens', 'features', 'video', 'faq', 'contact'].forEach(function (id) {
+      var el = document.getElementById(id);
+      if (el) io.observe(el);
+    });
+  }
+})();
+</script>
 
 </body>
 </html>
