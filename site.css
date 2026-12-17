@@ -78,13 +78,13 @@ img{max-width:100%}
 .frame .chrome i{width:9px;height:9px;border-radius:50%;background:rgba(240,237,222,.45)}
 .frame img{display:block;width:100%;height:auto}
 .hero-art{position:relative}
-.hero-art .badge{position:absolute;inset-inline-start:-14px;bottom:-18px;display:flex;align-items:center;gap:10px;background:var(--paper);border:1px solid var(--taupe);border-radius:12px;padding:8px 14px;box-shadow:var(--shadow);font-weight:700;font-size:.9rem;line-height:1.5}
+.hero-art .badge{position:absolute;left:50%;transform:translateX(-50%);bottom:-22px;white-space:nowrap;display:flex;align-items:center;gap:10px;background:var(--paper);border:1px solid var(--taupe);border-radius:12px;padding:8px 14px;box-shadow:var(--shadow);font-weight:700;font-size:.9rem;line-height:1.5}
 .hero-art .badge img{width:30px;height:auto}
 
 /* trust strip */
-.trust{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;list-style:none;margin:0;padding:22px 0 8px}
-.trust li{display:flex;gap:12px;align-items:flex-start;font-size:.95rem;line-height:1.7;font-weight:700}
-.trust li span{display:block;font-weight:400;color:var(--muted);font-size:.88rem}
+.trust{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;list-style:none;margin:0;padding:36px 0 8px}
+.trust li{display:flex;gap:12px;align-items:center;font-size:.95rem;line-height:1.7;font-weight:700}
+.trust li div span{display:block;font-weight:400;color:var(--muted);font-size:.88rem}
 .ico{flex:none;display:inline-grid;place-items:center;width:40px;height:40px;border-radius:12px;background:rgba(9,69,61,.08);color:var(--green)}
 .ico svg{width:22px;height:22px}
 
@@ -224,7 +224,7 @@ code{background:rgba(9,69,61,.08);padding:1px 6px;border-radius:4px;font-size:.8
   .toc ol{columns:1}
   .doc h1{font-size:1.7rem}
   .hero .cta .btn{flex:1 1 100%}
-  .hero-art .badge{inset-inline-start:8px;bottom:-16px}
+  .hero-art .badge{font-size:.85rem;padding:6px 12px;bottom:-20px}
   .types{grid-template-columns:repeat(3,1fr);gap:8px}
   .type{padding:12px 4px 10px;font-size:.86rem}
   .type svg{width:26px;height:26px}
