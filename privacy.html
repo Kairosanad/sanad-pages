@@ -11,89 +11,9 @@
 <link rel="icon" href="brand/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="icon" href="brand/icon-192.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="brand/apple-touch-icon.png">
-<style>
-:root{--green:#09453D;--burg:#960D41;--cream:#F0EDDE;--taupe:#C8C1AF;--paper:#F8F6EC;--muted:#4a5f5a}
-*{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--cream);color:var(--green);font-family:"Segoe UI",Tahoma,"Noto Naskh Arabic","Noto Sans Arabic",system-ui,-apple-system,Arial,sans-serif;font-size:17px;line-height:1.85}
-html[data-lang="ar"] .en{display:none}
-html[data-lang="en"] .ar{display:none}
-html[lang="en"] h1,html[lang="en"] h2{font-family:Georgia,"Times New Roman",serif}
-a{color:var(--burg);text-underline-offset:3px}
-a:focus-visible,button:focus-visible{outline:3px solid var(--burg);outline-offset:3px;border-radius:4px}
-img{max-width:100%}
-.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
-
-.top{border-bottom:1px solid var(--taupe);background:var(--paper)}
-.bar{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:68px}
-.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
-.brand .mark{height:34px;width:auto}
-.brand .word{height:26px;width:auto}
-.nav{display:flex;align-items:center;gap:20px;font-size:15px}
-.nav a{text-decoration:none;font-weight:600}
-.nav a:hover{text-decoration:underline}
-.lang-btn{font:inherit;font-size:15px;color:var(--burg);background:transparent;border:1.5px solid var(--burg);border-radius:999px;padding:3px 16px;cursor:pointer}
-.lang-btn:hover{background:var(--burg);color:#fff}
-
-/* legal documents */
-.doc{max-width:760px;margin:0 auto;padding:48px 24px 72px}
-.doc h1{font-size:2rem;line-height:1.35;color:var(--burg);margin:0 0 6px}
-.doc .updated{color:var(--muted);font-size:.92rem;margin:0 0 24px}
-.doc h2{font-size:1.25rem;line-height:1.5;margin:40px 0 10px;padding-top:18px;border-top:1px solid var(--taupe)}
-.doc h3{font-size:1.02rem;margin:22px 0 6px;color:var(--burg)}
-.doc p,.doc ul,.doc ol{margin:0 0 14px}
-.doc ul,.doc ol{padding-inline-start:1.4em}
-.doc li{margin-bottom:6px}
-code{background:rgba(9,69,61,.08);padding:1px 6px;border-radius:4px;font-size:.9em;direction:ltr;unicode-bidi:isolate}
-.toc{background:var(--paper);border:1px solid var(--taupe);border-radius:8px;padding:14px 22px;margin:0 0 8px;font-size:.95rem}
-.toc ol{margin:0;columns:2;column-gap:32px}
-.note{background:var(--paper);border-inline-start:4px solid var(--burg);padding:14px 18px;margin:18px 0;border-radius:4px}
-.note p{margin:0}
-.tbl-wrap{overflow-x:auto;margin:0 0 14px}
-table{width:100%;border-collapse:collapse;font-size:.95rem}
-th,td{text-align:start;padding:10px 12px;border-bottom:1px solid var(--taupe);vertical-align:top}
-th{color:var(--burg);font-weight:700}
-
-/* home */
-.hero{display:grid;grid-template-columns:1.25fr .75fr;gap:48px;align-items:center;padding:64px 0 48px}
-.hero h1{font-size:2.5rem;line-height:1.35;margin:0 0 16px;color:var(--green)}
-.hero p{margin:0 0 14px;max-width:34em;color:var(--muted);font-size:1.08rem}
-.hero .small{font-size:.95rem}
-.hero-art{display:flex;justify-content:center}
-.hero-art img{width:min(100%,250px);height:auto}
-.cta{display:flex;flex-wrap:wrap;gap:12px;margin:24px 0 16px}
-.btn{display:inline-block;padding:11px 28px;border-radius:999px;font-weight:700;text-decoration:none;border:1.5px solid transparent}
-.btn.primary{background:var(--burg);color:#fff}
-.btn.primary:hover{background:#7a0a34}
-.btn.ghost{border-color:var(--green);color:var(--green)}
-.btn.ghost:hover{background:var(--green);color:var(--cream)}
-.section{padding:40px 0}
-.section>h2{font-size:1.6rem;margin:0 0 8px}
-.section>.lead{margin:0 0 24px;color:var(--muted);max-width:40em}
-.feat{display:grid;grid-template-columns:repeat(2,1fr);gap:0 56px}
-.feat>div{border-top:1px solid var(--taupe);padding:18px 0 14px}
-.feat h3{margin:0 0 4px;font-size:1.08rem}
-.feat p{margin:0;color:var(--muted);font-size:.98rem;line-height:1.8}
-.callout{background:var(--paper);border:1px solid var(--taupe);border-radius:8px;padding:26px 28px;max-width:760px}
-.callout h2{margin:0 0 8px;font-size:1.3rem}
-.callout p{margin:0 0 10px}
-.callout p:last-child{margin:0}
-
-.foot{border-top:1px solid var(--taupe);padding:28px 0 44px;color:var(--muted);font-size:.95rem;background:var(--paper)}
-.foot .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center;justify-content:space-between}
-.foot nav{display:flex;flex-wrap:wrap;gap:8px 22px}
-
-@media(max-width:720px){
-  .hero{grid-template-columns:1fr;gap:24px;padding-top:36px}
-  .hero-art{order:-1}.hero-art img{width:110px}
-  .hero h1{font-size:1.9rem}
-  .feat{grid-template-columns:1fr}
-  .toc ol{columns:1}
-  .doc h1{font-size:1.65rem}
-  .nav a.hide-sm{display:none}
-}
-@media(prefers-reduced-motion:no-preference){.btn,.lang-btn{transition:background .15s,color .15s}}
-</style>
+<meta name="theme-color" content="#09453D">
+<link rel="preload" href="fonts/ibm-plex-sans-arabic-arabic-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="site.css">
 <script>
 (function () {
   var d = document.documentElement;
@@ -143,6 +63,7 @@ th{color:var(--burg);font-weight:700}
 <noscript><style>html[data-lang] .ar,html[data-lang] .en{display:revert!important}#lang-btn{display:none}</style></noscript>
 </head>
 <body>
+<a class="skip" href="#main"><span class="ar">تخطي إلى المحتوى</span><span class="en">Skip to content</span></a>
 
 <header class="top">
   <div class="wrap bar">
@@ -151,15 +72,16 @@ th{color:var(--burg);font-weight:700}
       <img class="word ar" src="brand/logo-ar.png" alt="سند" width="60" height="26">
       <img class="word en" src="brand/logo-en.png" alt="Sanad" width="79" height="26">
     </a>
-    <nav class="nav">
-      <a class="hide-sm" href="index.html"><span class="ar">الرئيسية</span><span class="en">Home</span></a>
+    <nav class="nav" aria-label="Main">
+      <a href="index.html"><span class="ar">الرئيسية</span><span class="en">Home</span></a>
+      <a class="hide-sm" href="privacy.html" aria-current="page"><span class="ar">الخصوصية</span><span class="en">Privacy</span></a>
       <a class="hide-sm" href="terms.html"><span class="ar">الشروط</span><span class="en">Terms</span></a>
       <button id="lang-btn" class="lang-btn" type="button" aria-label="Switch to English">English</button>
     </nav>
   </div>
 </header>
 
-<main>
+<main id="main">
 
 <article class="doc ar" lang="ar" dir="rtl">
   <h1>سياسة الخصوصية — سند (Sanad-POS)</h1>
@@ -167,14 +89,16 @@ th{color:var(--burg);font-weight:700}
 
   <p>سند نظام ويب لإدارة المبيعات والمخزون لمتاجر التجزئة. توضح هذه السياسة أنواع البيانات التي نعالجها، ولماذا، وكيف نحميها، وكيف تمارس حقوقك. تنطبق على هذا الموقع وعلى تطبيق سند.</p>
 
-  <h2>1. من نحن ودورنا</h2>
+  <nav class="toc" aria-label="المحتويات"><strong>المحتويات</strong><ol><li><a href="#s1-ar">من نحن ودورنا</a></li><li><a href="#s2-ar">البيانات التي نعالجها</a></li><li><a href="#google-ar">الربط مع Google (Google Sheets)</a></li><li><a href="#s4-ar">رسائل البريد الإلكتروني</a></li><li><a href="#s5-ar">النسخ الاحتياطي والاسترجاع</a></li><li><a href="#s6-ar">الاستضافة ومزودو الخدمة</a></li><li><a href="#s7-ar">التخزين في المتصفح وأدوات قياس الموقع</a></li><li><a href="#s8-ar">الأمان</a></li><li><a href="#s9-ar">الاحتفاظ والحذف</a></li><li><a href="#s10-ar">الامتثال</a></li><li><a href="#s11-ar">حقوقك</a></li><li><a href="#s12-ar">الأطفال والتعديلات</a></li><li><a href="#s13-ar">التواصل</a></li></ol></nav>
+
+  <h2 id="s1-ar">1. من نحن ودورنا</h2>
   <p>تُقدَّم الخدمة للتجار باشتراك، ويُنشئ فريق سند حسابات المتاجر؛ لا يوجد تسجيل ذاتي.</p>
   <ul>
     <li><strong>بيانات المتجر وعملائه</strong> التي يُدخلها صاحب المتجر: هو الجهة المتحكمة فيها، وسند يعالجها نيابةً عنه لتشغيل الخدمة فقط.</li>
     <li><strong>بيانات حساب المتجر والاشتراك:</strong> نحدد نحن أغراض استخدامها.</li>
   </ul>
 
-  <h2>2. البيانات التي نعالجها</h2>
+  <h2 id="s2-ar">2. البيانات التي نعالجها</h2>
   <ul>
     <li><strong>بيانات الحساب والاشتراك:</strong> اسم المتجر وبيانات التواصل مع المالك، وبيانات الاشتراك.</li>
     <li><strong>بيانات المستخدمين:</strong> الاسم والبريد الإلكتروني والهاتف (اختياري) والدور داخل المتجر. بيانات الدخول تُحفظ بشكل مؤمَّن ولا تُحفظ كنص صريح.</li>
@@ -199,16 +123,16 @@ th{color:var(--burg);font-weight:700}
   </div>
   <p>التزامًا بذلك: نستخدم بيانات Google لتقديم هذه الميزة فقط؛ لا نبيعها ولا نستخدمها للإعلانات؛ لا ننقلها لأي طرف إلا بقدر ما يلزم لتشغيل الميزة أو التزامًا بالقانون؛ لا يطّلع عليها أحد من فريقنا إلا بموافقتك أو لأغراض الأمان أو الالتزام القانوني؛ ولا نستخدمها لتدريب نماذج ذكاء اصطناعي.</p>
 
-  <h2>4. رسائل البريد الإلكتروني</h2>
+  <h2 id="s4-ar">4. رسائل البريد الإلكتروني</h2>
   <p>نرسل بريدًا لازمًا لتشغيل الخدمة، مثل تفعيل الحسابات وأكواد التحقق وتنبيهات الاشتراك، وتقارير ونسخًا احتياطية يطلبها صاحب المتجر أو يفعّلها، وردودًا على رسائلك إلينا.</p>
 
-  <h2>5. النسخ الاحتياطي والاسترجاع</h2>
+  <h2 id="s5-ar">5. النسخ الاحتياطي والاسترجاع</h2>
   <p>يستطيع صاحب المتجر تنزيل نسخة احتياطية مشفّرة، أو استلامها بالبريد إن فعّل ذلك. لا يتم الاسترجاع إلا بعد التحقق من هوية صاحب الحساب وتأكيده صراحةً، وهو يستبدل بيانات المتجر بمحتوى النسخة.</p>
 
-  <h2>6. الاستضافة ومزودو الخدمة</h2>
+  <h2 id="s6-ar">6. الاستضافة ومزودو الخدمة</h2>
   <p>نستعين بجهات موثوقة لاستضافة النظام وقاعدة البيانات وتخزين الملفات وحماية الموقع وإرسال البريد. تعالج هذه الجهات البيانات لتقديم خدماتها لنا فقط. تُستضاف البيانات داخل الاتحاد الأوروبي. لا نبيع بيانات المتاجر وعملائها ولا نشاركها لأغراض تسويقية. أما أدوات قياس الموقع العام فمذكورة في القسم 7.</p>
 
-  <h2>7. التخزين في المتصفح وأدوات قياس الموقع</h2>
+  <h2 id="s7-ar">7. التخزين في المتصفح وأدوات قياس الموقع</h2>
   <h3>داخل تطبيق سند</h3>
   <p>يحفظ التطبيق على جهازك ما يلزم لعمله، مثل جلسة الدخول وتفضيلاتك وبيانات وضع الأوفلاين إلى أن تُرفع، ولا يستخدمها لتتبعك. لا نستخدم داخل التطبيق ملفات تعريف ارتباط إعلانية أو تحليلية.</p>
   <h3>على الموقع العام (sanad-pos.com) فقط</h3>
@@ -220,10 +144,10 @@ th{color:var(--burg);font-weight:700}
   </ul>
   <p>لا تحتوي صفحات الموقع على نماذج أو حقول لإدخال بيانات شخصية، ولا تعمل هذه الأدوات داخل تطبيق سند، ولا تتلقى أي بيانات من حسابات المتاجر أو من الربط مع Google. يمكنك منعها بحجب ملفات تعريف الارتباط من إعدادات متصفحك أو باستخدام إضافات حجب التتبع، وسيعمل الموقع بعدها بشكل طبيعي.</p>
 
-  <h2>8. الأمان</h2>
+  <h2 id="s8-ar">8. الأمان</h2>
   <p>نطبّق إجراءات تقنية وتنظيمية لحماية البيانات، منها تشفير الاتصال والتخزين، وحفظ كلمات المرور بشكل مؤمَّن، وفصل بيانات كل متجر وكل فرع عن غيره، وصلاحيات حسب الدور، وإنهاء الجلسات الخاملة. لا يوجد نظام آمن بنسبة 100%، لكننا نعمل باستمرار على تقليل المخاطر.</p>
 
-  <h2>9. الاحتفاظ والحذف</h2>
+  <h2 id="s9-ar">9. الاحتفاظ والحذف</h2>
   <ul>
     <li>تبقى بيانات المتجر طالما الحساب قائم، ولا تُحذف تلقائيًا عند انتهاء الاشتراك.</li>
     <li>ما يُحذف من داخل النظام يمر بفترة أرشفة قابلة للاسترجاع قبل الحذف النهائي. عند الحذف النهائي لبيانات شخص نمسح بياناته الشخصية، وتبقى السجلات المالية دون بيانات تعرّف به حفاظًا على سلامتها.</li>
@@ -231,18 +155,19 @@ th{color:var(--burg);font-weight:700}
     <li>ملف Google Sheets وأي بريد وصلك خارج تحكمنا بعد إرساله، وتحذفه أنت.</li>
   </ul>
 
-  <h2>10. الامتثال</h2>
+  <h2 id="s10-ar">10. الامتثال</h2>
   <p>تستند معالجتنا إلى قانون حماية البيانات الشخصية المصري رقم 151 لسنة 2020. على صاحب المتجر إبلاغ عملائه بما يسجله عنهم، ونوفر له أدوات تعينه على الامتثال، ومنها تسجيل حوادث الأمان وإشعار المتأثرين بها.</p>
 
-  <h2>11. حقوقك</h2>
+  <h2 id="s11-ar">11. حقوقك</h2>
   <p>يحق لك طلب الاطلاع على بياناتك أو تصحيحها أو حذفها، وسحب ربط Google في أي وقت. إذا كنت عميلًا لمتجر يستخدم سند فتواصل أولًا مع المتجر لأنه المتحكم في بياناتك ونحن نساعده في تنفيذ طلبك. وللطلبات المتعلقة بحسابات المتاجر والمستخدمين راسلنا على البريد أدناه.</p>
 
-  <h2>12. الأطفال والتعديلات</h2>
+  <h2 id="s12-ar">12. الأطفال والتعديلات</h2>
   <p>الخدمة موجهة للتجار ولا تستهدف الأطفال. قد نحدّث هذه السياسة ونذكر تاريخ آخر تحديث أعلاها، ونبلغ أصحاب الحسابات بالتعديلات الجوهرية.</p>
 
-  <h2>13. التواصل</h2>
+  <h2 id="s13-ar">13. التواصل</h2>
   <p>لأي استفسار عن هذه السياسة أو بياناتك: <a href="mailto:contact@sanad-pos.com">contact@sanad-pos.com</a></p>
   <p>أو تواصل معنا عبر: <a href="https://wa.me/201119638778" target="_blank" rel="noopener">واتساب</a> · <a href="https://www.facebook.com/Sanadpos.eg" target="_blank" rel="noopener">Facebook</a> · <a href="https://www.instagram.com/sanadpos.eg/" target="_blank" rel="noopener">Instagram</a></p>
+  <a class="to-top" href="#main">ارجع لأول الصفحة ↑</a>
 </article>
 
 <article class="doc en" lang="en" dir="ltr">
@@ -251,14 +176,16 @@ th{color:var(--burg);font-weight:700}
 
   <p>Sanad is a web-based system for managing sales and inventory for retail shops. This policy explains the types of data we process, why, how we protect it, and how you can exercise your rights. It applies to this website and to the Sanad application.</p>
 
-  <h2>1. Who we are and our role</h2>
+  <nav class="toc" aria-label="Contents"><strong>Contents</strong><ol><li><a href="#s1-en">Who we are and our role</a></li><li><a href="#s2-en">Data we process</a></li><li><a href="#google">Google integration (Google Sheets)</a></li><li><a href="#s4-en">Emails</a></li><li><a href="#s5-en">Backup and restore</a></li><li><a href="#s6-en">Hosting and service providers</a></li><li><a href="#s7-en">Browser storage and website measurement tools</a></li><li><a href="#s8-en">Security</a></li><li><a href="#s9-en">Retention and deletion</a></li><li><a href="#s10-en">Compliance</a></li><li><a href="#s11-en">Your rights</a></li><li><a href="#s12-en">Children and changes</a></li><li><a href="#s13-en">Contact</a></li></ol></nav>
+
+  <h2 id="s1-en">1. Who we are and our role</h2>
   <p>The service is offered to merchants by subscription. The Sanad team creates shop accounts; there is no self-registration.</p>
   <ul>
     <li><strong>Shop and customer data</strong> entered by the shop owner: the owner decides how it is used, and Sanad processes it on the owner's behalf solely to run the service.</li>
     <li><strong>Shop account and subscription data:</strong> we decide how it is used.</li>
   </ul>
 
-  <h2>2. Data we process</h2>
+  <h2 id="s2-en">2. Data we process</h2>
   <ul>
     <li><strong>Account and subscription data:</strong> shop name, contact details of the owner, and subscription information.</li>
     <li><strong>User data:</strong> name, email, phone (optional) and role within the shop. Sign-in credentials are stored securely and never as plain text.</li>
@@ -283,16 +210,16 @@ th{color:var(--burg);font-weight:700}
   </div>
   <p>In line with that: we use Google data only to provide this feature; we do not sell it or use it for advertising; we do not transfer it to anyone except as needed to operate the feature or to comply with law; our team does not read it unless you consent, or for security or legal compliance; and we do not use it to train AI models.</p>
 
-  <h2>4. Emails</h2>
+  <h2 id="s4-en">4. Emails</h2>
   <p>We send email needed to run the service, such as account activation, verification codes and subscription reminders; reports and backups that the shop owner requests or enables; and replies to your messages to us.</p>
 
-  <h2>5. Backup and restore</h2>
+  <h2 id="s5-en">5. Backup and restore</h2>
   <p>The shop owner can download an encrypted backup, or receive one by email if they enable it. A restore happens only after the account owner's identity is verified and explicitly confirmed, and it replaces the shop's data with the backup's contents.</p>
 
-  <h2>6. Hosting and service providers</h2>
+  <h2 id="s6-en">6. Hosting and service providers</h2>
   <p>We use trusted providers to host the system and database, store files, protect the site and deliver email. They process data only to provide those services to us. Data is hosted within the European Union. We do not sell shops' or their customers' data or share it for marketing. The measurement tools on the public website are described in section 7.</p>
 
-  <h2>7. Browser storage and website measurement tools</h2>
+  <h2 id="s7-en">7. Browser storage and website measurement tools</h2>
   <h3>Inside the Sanad application</h3>
   <p>The app keeps on your device what it needs to work, such as your sign-in session, your preferences, and offline data until it uploads. It does not use this to track you. We do not use advertising or analytics cookies inside the app.</p>
   <h3>On the public website (sanad-pos.com) only</h3>
@@ -304,10 +231,10 @@ th{color:var(--burg);font-weight:700}
   </ul>
   <p>The website's pages have no forms or fields for entering personal data, and these tools do not run inside the Sanad application or receive any data from shop accounts or from the Google integration. You can block them by blocking cookies in your browser settings or with a tracking-blocker extension, and the site will keep working normally.</p>
 
-  <h2>8. Security</h2>
+  <h2 id="s8-en">8. Security</h2>
   <p>We apply technical and organizational measures to protect data, including encryption in transit and at rest, secure storage of passwords, separation of each shop's and each branch's data from others, role-based permissions, and ending inactive sessions. No system is 100% secure, but we work continuously to reduce risk.</p>
 
-  <h2>9. Retention and deletion</h2>
+  <h2 id="s9-en">9. Retention and deletion</h2>
   <ul>
     <li>Shop data is kept while the account exists and is not deleted automatically when a subscription expires.</li>
     <li>Whatever is deleted inside the system goes through a recoverable archive period before permanent deletion. When a person's data is permanently deleted, we erase their personal details, and financial records remain without identifying data to preserve their integrity.</li>
@@ -315,26 +242,33 @@ th{color:var(--burg);font-weight:700}
     <li>The Google Sheets file and any email you received are outside our control once sent, and you delete them yourself.</li>
   </ul>
 
-  <h2>10. Compliance</h2>
+  <h2 id="s10-en">10. Compliance</h2>
   <p>Our processing is guided by Egypt's Personal Data Protection Law No. 151 of 2020. A shop owner must tell their customers what is recorded about them. We provide tools to help the shop comply, including logging security incidents and notifying those affected.</p>
 
-  <h2>11. Your rights</h2>
+  <h2 id="s11-en">11. Your rights</h2>
   <p>You may ask to access, correct or delete your data, and withdraw the Google connection at any time. If you are a customer of a shop that uses Sanad, contact that shop first because it decides how your data is used, and we help it carry out your request. For requests about shop accounts and users, write to the address below.</p>
 
-  <h2>12. Children and changes</h2>
+  <h2 id="s12-en">12. Children and changes</h2>
   <p>The service is for merchants and is not aimed at children. We may update this policy, we show the date of the latest update at the top, and we notify account owners of material changes.</p>
 
-  <h2>13. Contact</h2>
+  <h2 id="s13-en">13. Contact</h2>
   <p>Questions about this policy or your data: <a href="mailto:contact@sanad-pos.com">contact@sanad-pos.com</a></p>
   <p>Or reach us on: <a href="https://wa.me/201119638778" target="_blank" rel="noopener">WhatsApp</a> · <a href="https://www.facebook.com/Sanadpos.eg" target="_blank" rel="noopener">Facebook</a> · <a href="https://www.instagram.com/sanadpos.eg/" target="_blank" rel="noopener">Instagram</a></p>
+  <a class="to-top" href="#main">Back to top ↑</a>
 </article>
 
 </main>
 
 <footer class="foot">
   <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Sanad-POS">
+      <img class="mark" src="brand/logo-mark.png" alt="" width="26" height="28">
+      <img class="word ar" src="brand/logo-ar.png" alt="سند" width="51" height="22">
+      <img class="word en" src="brand/logo-en.png" alt="Sanad" width="67" height="22">
+    </a>
     <nav aria-label="Footer">
       <a href="index.html"><span class="ar">الرئيسية</span><span class="en">Home</span></a>
+      <a href="privacy.html"><span class="ar">سياسة الخصوصية</span><span class="en">Privacy Policy</span></a>
       <a href="terms.html"><span class="ar">شروط الاستخدام</span><span class="en">Terms of Service</span></a>
       <a href="mailto:contact@sanad-pos.com">contact@sanad-pos.com</a>
       <a href="https://wa.me/201119638778" target="_blank" rel="noopener"><span class="ar">واتساب</span><span class="en">WhatsApp</span></a>
