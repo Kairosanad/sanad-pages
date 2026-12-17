@@ -3,156 +3,23 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title data-ar="سند (Sanad-POS) — نظام نقاط البيع والمخزون لمتاجر التجزئة" data-en="Sanad-POS — Point of sale and inventory for retail shops">Sanad-POS (سند) — Point of sale and inventory for retail shops | نظام نقاط البيع والمخزون</title>
+<title data-ar="سند (Sanad-POS) — نظام كاشير ومخزون لمحلات التجزئة" data-en="Sanad-POS — Point of sale and inventory for retail shops">Sanad-POS (سند) — Point of sale and inventory for retail shops | نظام كاشير ومخزون لمحلات التجزئة</title>
 <meta name="description"
-      content="Sanad-POS (سند): point of sale, per-branch inventory, reports and backups for retail shops. نظام نقاط بيع ومخزون وتقارير لمتاجر التجزئة بفرع أو عدة فروع."
-      data-ar="سند: نظام ويب لمتاجر التجزئة — نقطة بيع، مخزون لكل فرع، تقارير، ونسخ احتياطي، مع وضع أوفلاين وواجهة عربي/إنجليزي."
-      data-en="Sanad-POS is a web-based point of sale and inventory system for retail shops: per-branch stock, reports, backups, offline selling, and a full Arabic/English interface.">
+      content="Sanad-POS (سند): point of sale, per-branch inventory, reports and backups for retail shops. نظام كاشير ومخزون وتقارير لمحلات التجزئة بفرع أو عدة فروع."
+      data-ar="سند: نظام ويب لمحلات التجزئة — كاشير، مخزون لكل فرع، موردين، مصروفات، تقارير ونسخ احتياطي، والبيع بيكمّل لو النت قطع. عربي وإنجليزي."
+      data-en="Sanad-POS is a web-based point of sale and inventory system for retail shops: per-branch stock, suppliers, expenses, reports, backups, selling that carries on offline, and a full Arabic/English interface.">
 <meta name="google-site-verification" content="mAslJJPmhC9JXXQ7WRaGkBwQIzqg67gdCwm4RnlbITw">
+<meta name="theme-color" content="#09453D">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Sanad-POS — سند">
-<meta property="og:description" content="Point of sale, inventory and reports for retail shops.">
-<meta property="og:image" content="https://sanad-pos.com/brand/logo-mark.png">
+<meta property="og:description" content="نظام كاشير وإدارة لمحلك، بفرع واحد أو عدة فروع. Point of sale, inventory and reports for retail shops.">
+<meta property="og:image" content="https://sanad-pos.com/brand/shot-pos.webp">
 <link rel="icon" href="brand/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="icon" href="brand/icon-192.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="brand/apple-touch-icon.png">
-<style>
-:root{--green:#09453D;--burg:#960D41;--cream:#F0EDDE;--taupe:#C8C1AF;--paper:#F8F6EC;--muted:#4a5f5a}
-*{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
-body{margin:0;background:var(--cream);color:var(--green);font-family:"Segoe UI",Tahoma,"Noto Naskh Arabic","Noto Sans Arabic",system-ui,-apple-system,Arial,sans-serif;font-size:17px;line-height:1.85}
-html[data-lang="ar"] .en{display:none}
-html[data-lang="en"] .ar{display:none}
-html[lang="en"] h1,html[lang="en"] h2{font-family:Georgia,"Times New Roman",serif}
-a{color:var(--burg);text-underline-offset:3px}
-a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--burg);outline-offset:3px;border-radius:4px}
-img{max-width:100%}
-.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
-
-.top{border-bottom:1px solid var(--taupe);background:var(--paper)}
-.bar{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:68px}
-.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
-.brand .mark{height:34px;width:auto}
-.brand .word{height:26px;width:auto}
-.nav{display:flex;align-items:center;gap:20px;font-size:15px}
-.nav a{text-decoration:none;font-weight:600}
-.nav a:hover{text-decoration:underline}
-.nav .btn{padding:6px 20px;font-size:15px}
-.nav .btn:hover{text-decoration:none}
-.lang-btn{font:inherit;font-size:15px;color:var(--burg);background:transparent;border:1.5px solid var(--burg);border-radius:999px;padding:3px 16px;cursor:pointer}
-.lang-btn:hover{background:var(--burg);color:#fff}
-
-/* legal documents (shared with privacy/terms) */
-.doc{max-width:760px;margin:0 auto;padding:48px 24px 72px}
-.doc h1{font-size:2rem;line-height:1.35;color:var(--burg);margin:0 0 6px}
-.doc .updated{color:var(--muted);font-size:.92rem;margin:0 0 24px}
-.doc h2{font-size:1.25rem;line-height:1.5;margin:40px 0 10px;padding-top:18px;border-top:1px solid var(--taupe)}
-.doc h3{font-size:1.02rem;margin:22px 0 6px;color:var(--burg)}
-.doc p,.doc ul,.doc ol{margin:0 0 14px}
-.doc ul,.doc ol{padding-inline-start:1.4em}
-.doc li{margin-bottom:6px}
-code{background:rgba(9,69,61,.08);padding:1px 6px;border-radius:4px;font-size:.9em;direction:ltr;unicode-bidi:isolate}
-.toc{background:var(--paper);border:1px solid var(--taupe);border-radius:8px;padding:14px 22px;margin:0 0 8px;font-size:.95rem}
-.toc ol{margin:0;columns:2;column-gap:32px}
-.note{background:var(--paper);border-inline-start:4px solid var(--burg);padding:14px 18px;margin:18px 0;border-radius:4px}
-.note p{margin:0}
-.tbl-wrap{overflow-x:auto;margin:0 0 14px}
-table{width:100%;border-collapse:collapse;font-size:.95rem}
-th,td{text-align:start;padding:10px 12px;border-bottom:1px solid var(--taupe);vertical-align:top}
-th{color:var(--burg);font-weight:700}
-
-/* home */
-.hero{display:grid;grid-template-columns:1.25fr .75fr;gap:48px;align-items:center;padding:64px 0 48px}
-.hero h1{font-size:2.5rem;line-height:1.35;margin:0 0 16px;color:var(--green)}
-.hero p{margin:0 0 14px;max-width:34em;color:var(--muted);font-size:1.08rem}
-.hero .small{font-size:.95rem}
-.hero-art{display:flex;justify-content:center}
-.hero-art img{width:min(100%,250px);height:auto}
-.chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:0 0 4px}
-.chips li{background:var(--paper);border:1px solid var(--taupe);border-radius:999px;padding:1px 14px;font-size:.92rem;font-weight:600;line-height:1.9}
-.cta{display:flex;flex-wrap:wrap;gap:12px;margin:24px 0 16px}
-.btn{display:inline-block;padding:11px 28px;border-radius:999px;font-weight:700;text-decoration:none;border:1.5px solid transparent;text-align:center}
-.btn.primary{background:var(--burg);color:#fff}
-.btn.primary:hover{background:#7a0a34}
-.btn.ghost{border-color:var(--green);color:var(--green)}
-.btn.ghost:hover{background:var(--green);color:var(--cream)}
-.btn.big{padding:14px 38px;font-size:1.08rem}
-.section{padding:40px 0}
-.section>h2{font-size:1.6rem;margin:0 0 8px}
-.section>.lead{margin:0 0 24px;color:var(--muted);max-width:40em}
-.feat{display:grid;grid-template-columns:repeat(2,1fr);gap:0 56px}
-.feat>div{border-top:1px solid var(--taupe);padding:18px 0 14px}
-.feat h3{margin:0 0 4px;font-size:1.08rem}
-.feat p{margin:0;color:var(--muted);font-size:.98rem;line-height:1.8}
-
-/* how it works */
-.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin:0}
-.steps>div{border-top:3px solid var(--burg);padding-top:14px}
-.steps .n{display:inline-block;min-width:30px;height:30px;line-height:30px;text-align:center;border-radius:50%;background:var(--burg);color:#fff;font-weight:700;font-size:.95rem;margin-bottom:6px}
-.steps h3{margin:0 0 4px;font-size:1.08rem}
-.steps p{margin:0;color:var(--muted);font-size:.98rem;line-height:1.8}
-
-/* faq */
-.faq{max-width:760px}
-.faq details{border-top:1px solid var(--taupe);padding:2px 0}
-.faq details:last-child{border-bottom:1px solid var(--taupe)}
-.faq summary{cursor:pointer;font-weight:700;padding:12px 0;list-style:none;display:flex;justify-content:space-between;gap:16px;align-items:center}
-.faq summary::-webkit-details-marker{display:none}
-.faq summary::after{content:"+";color:var(--burg);font-size:1.4rem;line-height:1;flex:none}
-.faq details[open] summary::after{content:"\2212"}
-.faq details p{margin:0 0 14px;color:var(--muted)}
-
-/* screenshots + video + lightbox */
-.shots{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin:0}
-.shot{margin:0}
-.shot.big{grid-column:1/-1}
-.shot a{display:block;border:1px solid var(--taupe);border-radius:10px;overflow:hidden;background:var(--paper);box-shadow:0 6px 24px rgba(9,69,61,.10)}
-.shot img{display:block;width:100%;height:auto}
-.shot figcaption{margin:8px 2px 0;color:var(--muted);font-size:.95rem;line-height:1.7}
-.video{position:relative;aspect-ratio:16/9;max-width:860px;border-radius:10px;overflow:hidden;border:1px solid var(--taupe);background:#0b2e29}
-.video-poster{display:block;width:100%;height:100%}
-.video-poster img{display:block;width:100%;height:100%;object-fit:cover;opacity:.8}
-.video .play{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:78px;height:78px;border-radius:50%;background:var(--burg);box-shadow:0 4px 18px rgba(0,0,0,.3)}
-.video .play::before{content:"";position:absolute;top:50%;left:50%;transform:translate(-35%,-50%);border-style:solid;border-width:15px 0 15px 24px;border-color:transparent transparent transparent #fff}
-.video-poster:hover .play{background:#7a0a34}
-.video iframe{position:absolute;top:0;left:0;width:100%;height:100%;border:0}
-.video-link{margin:10px 0 0;font-size:.95rem}
-dialog#lb{border:0;padding:0;background:transparent;max-width:96vw;max-height:94vh;overflow:visible}
-dialog#lb::backdrop{background:rgba(9,40,35,.84)}
-.lb-scroll{overflow:auto;max-width:96vw;max-height:92vh;border-radius:10px;background:var(--cream)}
-#lb-img{display:block;width:min(1600px,max(96vw,1000px));height:auto}
-.lb-close{position:absolute;top:10px;right:22px;width:42px;height:42px;border-radius:50%;border:0;background:var(--burg);color:#fff;font-size:1.6rem;line-height:1;cursor:pointer}
-.lb-close:hover{background:#7a0a34}
-
-.callout{background:var(--paper);border:1px solid var(--taupe);border-radius:8px;padding:26px 28px;max-width:760px}
-.callout h2{margin:0 0 8px;font-size:1.3rem}
-.callout p{margin:0 0 10px}
-.callout p:last-child{margin:0}
-
-.foot{border-top:1px solid var(--taupe);padding:28px 0 44px;color:var(--muted);font-size:.95rem;background:var(--paper)}
-.foot .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center;justify-content:space-between}
-.foot nav{display:flex;flex-wrap:wrap;gap:8px 22px}
-
-/* sticky WhatsApp bar (mobile only) */
-.sticky-wa{display:none}
-
-@media(max-width:720px){
-  .hero{grid-template-columns:1fr;gap:24px;padding-top:36px}
-  .hero-art{order:-1}.hero-art img{width:110px}
-  .hero h1{font-size:1.9rem}
-  .feat{grid-template-columns:1fr}
-  .steps{grid-template-columns:1fr;gap:20px}
-  .shots{grid-template-columns:1fr}
-  .toc ol{columns:1}
-  .doc h1{font-size:1.65rem}
-  .nav a.hide-sm{display:none}
-  .hero .cta .btn{flex:1 1 100%}
-  body{padding-bottom:calc(84px + env(safe-area-inset-bottom,0px))}
-  .sticky-wa{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:50;padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));background:var(--paper);border-top:1px solid var(--taupe);box-shadow:0 -4px 16px rgba(9,69,61,.12)}
-  .sticky-wa .btn{flex:1;padding:13px 20px;font-size:1.05rem}
-}
-@media(prefers-reduced-motion:no-preference){.btn,.lang-btn{transition:background .15s,color .15s}}
-</style>
+<link rel="preload" href="fonts/ibm-plex-sans-arabic-arabic-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/el-messiri-arabic-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="site.css">
 <script>
 (function () {
   var d = document.documentElement;
@@ -222,7 +89,8 @@ dialog#lb::backdrop{background:rgba(9,40,35,.84)}
 })();
 </script>
 </head>
-<body>
+<body class="page-home">
+<a class="skip" href="#main"><span class="ar">تخطي إلى المحتوى</span><span class="en">Skip to content</span></a>
 
 <header class="top">
   <div class="wrap bar">
@@ -231,120 +99,143 @@ dialog#lb::backdrop{background:rgba(9,40,35,.84)}
       <img class="word ar" src="brand/logo-ar.png" alt="سند" width="60" height="26">
       <img class="word en" src="brand/logo-en.png" alt="Sanad" width="79" height="26">
     </a>
-    <nav class="nav">
-      <a class="hide-sm" href="privacy.html"><span class="ar">الخصوصية</span><span class="en">Privacy</span></a>
-      <a class="hide-sm" href="terms.html"><span class="ar">الشروط</span><span class="en">Terms</span></a>
-      <a class="btn primary hide-sm" href="https://wa.me/201119638778" data-wa data-place="header" target="_blank" rel="noopener"><span class="ar">كلمنا على واتساب</span><span class="en">WhatsApp us</span></a>
+    <nav class="nav" aria-label="Main">
+      <a class="hide-sm" href="#for"><span class="ar" lang="ar">لمحلك</span><span class="en" lang="en">Your shop</span></a>
+      <a class="hide-sm" href="#features"><span class="ar" lang="ar">المميزات</span><span class="en" lang="en">Features</span></a>
+      <a class="hide-sm hide-md" href="#video"><span class="ar" lang="ar">الفيديو</span><span class="en" lang="en">Video</span></a>
+      <a class="hide-sm hide-md" href="#faq"><span class="ar" lang="ar">أسئلة</span><span class="en" lang="en">FAQ</span></a>
+      <a class="btn primary hide-sm" href="https://wa.me/201119638778" data-wa data-place="header" target="_blank" rel="noopener"><span class="ar" lang="ar">كلمنا على واتساب</span><span class="en" lang="en">WhatsApp us</span></a>
       <button id="lang-btn" class="lang-btn" type="button" aria-label="Switch to English">English</button>
     </nav>
   </div>
 </header>
 
-<main>
+<main id="main">
 <div class="wrap">
 
   <section class="hero">
     <div>
       <div class="ar" lang="ar">
-        <h1>نظام كاشير وإدارة لمحلك، بفرع واحد أو عدة فروع</h1>
-        <p>سند نظام ويب لمتاجر التجزئة. تبيع، وتتابع المخزون لكل فرع، وتشوف حسابات اليوم من أي جهاز.</p>
+        <h1>نظام كاشير وإدارة لمحلك، <em>بفرع واحد أو عدة فروع</em></h1>
+        <p>سند نظام ويب لمحلات التجزئة. تبيع، وتتابع مخزون كل فرع، وتعرف حسابات اليوم وصافي ربحك من أي جهاز.</p>
         <ul class="chips">
           <li>تجربة 14 يوم</li>
-          <li>يكمّل البيع بدون إنترنت</li>
+          <li>البيع بيكمّل لو النت قطع</li>
           <li>عربي وإنجليزي</li>
           <li>فروع متعددة</li>
           <li>اشتراك سنوي</li>
         </ul>
       </div>
       <div class="en" lang="en">
-        <h1>Point of sale, inventory and reports for your shop — one branch or many</h1>
-        <p>Sanad is a web-based system for retail shops. Sell, track stock branch by branch, and check the day's numbers from any device.</p>
+        <h1>Point of sale, stock and reports for your shop, <em>one branch or many</em></h1>
+        <p>Sanad is a web-based system for retail shops. Sell, track stock branch by branch, and check the day's numbers and your net profit from any device.</p>
         <ul class="chips">
           <li>14-day trial</li>
-          <li>Keeps selling offline</li>
+          <li>Keeps selling if the internet drops</li>
           <li>Arabic and English</li>
           <li>Multiple branches</li>
           <li>Annual subscription</li>
         </ul>
       </div>
       <div class="cta">
-        <a class="btn primary big" href="https://wa.me/201119638778" data-wa data-place="hero" target="_blank" rel="noopener"><span class="ar">كلمنا على واتساب</span><span class="en">Message us on WhatsApp</span></a>
-        <a class="btn ghost big" href="#features"><span class="ar">شوف المميزات</span><span class="en">See what it does</span></a>
+        <a class="btn primary big" href="https://wa.me/201119638778" data-wa data-place="hero" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19z"/><path d="M9 10h6M9 13h4"/></svg><span class="ar" lang="ar">كلمنا على واتساب</span><span class="en" lang="en">Message us on WhatsApp</span></a>
+        <a class="btn ghost big" href="#for"><span class="ar" lang="ar">شوف هيفيد محلك في إيه</span><span class="en" lang="en">See what it does for your shop</span></a>
       </div>
-      <p class="small ar" lang="ar">الحسابات يُنشئها فريق سند بعد الاتفاق مع صاحب المتجر، ولا يوجد تسجيل ذاتي.</p>
+      <p class="small ar" lang="ar">الحسابات بينشئها فريق سند بعد الاتفاق مع صاحب المحل، ومفيش تسجيل ذاتي.</p>
       <p class="small en" lang="en">Accounts are created by the Sanad team after an agreement with the shop owner; there is no self-registration.</p>
     </div>
     <div class="hero-art">
-      <img src="brand/logo-mark.png" alt="" width="250" height="269">
+      <a class="frame" href="brand/shot-pos.webp" data-zoom target="_blank" rel="noopener">
+        <span class="chrome" aria-hidden="true"><i></i><i></i><i></i></span>
+        <img src="brand/shot-pos.webp" width="1600" height="912" fetchpriority="high" alt="شاشة البيع في سند / Sanad point-of-sale screen">
+      </a>
+      <div class="badge"><img src="brand/logo-mark.png" alt="" width="30" height="32"><span class="ar" lang="ar">شاشة البيع الحقيقية في سند</span><span class="en" lang="en">The real Sanad sales screen</span></div>
     </div>
   </section>
 
+  <ul class="trust">
+      <li><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="2" y="4.5" width="14" height="10" rx="1.5"/><path d="M6 18.5h6M9 14.5v4"/><rect x="17.5" y="8" width="4.5" height="11" rx="1"/></svg></span><div><div class="ar" lang="ar">كمبيوتر وتابلت وموبايل<span>مفيش برنامج تنزّله</span></div><div class="en" lang="en">Computer, tablet or phone<span>Nothing to install</span></div></div></li>
+      <li><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M2.5 9a14 14 0 0 1 19 0M5.5 12.3a9.5 9.5 0 0 1 13 0M8.6 15.5a5 5 0 0 1 6.8 0"/><circle cx="12" cy="19" r="1"/></svg></span><div><div class="ar" lang="ar">البيع بيكمّل لو النت قطع<span>بالباركود، والفواتير بتترفع بعدين</span></div><div class="en" lang="en">Keeps selling if the internet drops<span>By barcode; invoices upload later</span></div></div></li>
+      <li><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3M12 15v2"/></svg></span><div><div class="ar" lang="ar">أرباحك ليك إنت<span>الكاشير مبيشوفش التكلفة ولا الربح</span></div><div class="en" lang="en">Your profit stays private<span>Cashiers never see cost or profit</span></div></div></li>
+      <li><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 20 6v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg></span><div><div class="ar" lang="ar">بياناتك في أمان<span>نسخ احتياطي مشفّر وكل فرع منفصل</span></div><div class="en" lang="en">Your data is safe<span>Encrypted backups, branches kept apart</span></div></div></li>
+  </ul>
+</div>
+
+<section class="section alt" id="for" aria-labelledby="for-h">
+  <div class="wrap">
+    <p class="kicker"><span class="ar" lang="ar">سند لمحلك</span><span class="en" lang="en">Sanad for your shop</span></p>
+    <h2 class="title" id="for-h"><span class="ar" lang="ar">اختار نوع محلك، وشوف سند هيفيدك في إيه</span><span class="en" lang="en">Pick your kind of shop and see how Sanad helps</span></h2>
+    <p class="lead ar" lang="ar">كل المميزات متاحة لكل المحلات. دي اللي بتفرق أكتر مع نوع محلك.</p>
+    <p class="lead en" lang="en">Every feature is available to every shop. These are the ones that matter most for yours.</p>
+    <div class="types" role="tablist" aria-label="نوع المحل / Kind of shop">
+        <button class="type" type="button" role="tab" id="t-clothes" aria-controls="p-clothes" aria-selected="true" tabindex="0" data-type="clothes" data-wa-ar="محل ملابس" data-wa-en="a clothes shop"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8.5 3 3 6.2l2 4.1 2-1.1V21h10V9.2l2 1.1 2-4.1L15.5 3a3.5 3.5 0 0 1-7 0z"/></svg><span class="ar" lang="ar">ملابس وأحذية</span><span class="en" lang="en">Clothes & shoes</span></button>
+        <button class="type" type="button" role="tab" id="t-optical" aria-controls="p-optical" aria-selected="false" tabindex="-1" data-type="optical" data-wa-ar="محل نضارات" data-wa-en="an optical shop"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="6.5" cy="14.5" r="3.5"/><circle cx="17.5" cy="14.5" r="3.5"/><path d="M10 14.5a2 2 0 0 1 4 0M3 14.5 4.6 7H7M21 14.5 19.4 7H17"/></svg><span class="ar" lang="ar">نضارات</span><span class="en" lang="en">Optical shops</span></button>
+        <button class="type" type="button" role="tab" id="t-mobile" aria-controls="p-mobile" aria-selected="false" tabindex="-1" data-type="mobile" data-wa-ar="محل موبايلات" data-wa-en="a phone shop"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="6.5" y="2.5" width="11" height="19" rx="2.2"/><path d="M11 18.5h2"/></svg><span class="ar" lang="ar">موبايلات وإكسسوارات</span><span class="en" lang="en">Phones & accessories</span></button>
+        <button class="type" type="button" role="tab" id="t-grocery" aria-controls="p-grocery" aria-selected="false" tabindex="-1" data-type="grocery" data-wa-ar="سوبر ماركت" data-wa-en="a supermarket"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 4h2l2.2 10.2a1.5 1.5 0 0 0 1.5 1.2h8.6a1.5 1.5 0 0 0 1.5-1.1L21 8H6.2"/><circle cx="9.5" cy="19.5" r="1.3"/><circle cx="17" cy="19.5" r="1.3"/></svg><span class="ar" lang="ar">سوبر ماركت وبقالة</span><span class="en" lang="en">Supermarkets & grocery</span></button>
+        <button class="type" type="button" role="tab" id="t-beauty" aria-controls="p-beauty" aria-selected="false" tabindex="-1" data-type="beauty" data-wa-ar="محل مستحضرات تجميل وعطور" data-wa-en="a beauty and perfume shop"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="5" y="9" width="14" height="12" rx="3"/><path d="M9 9V6h6v3M10.5 6V3h3v3M9 14h6"/></svg><span class="ar" lang="ar">تجميل وعطور</span><span class="en" lang="en">Beauty & perfume</span></button>
+        <button class="type" type="button" role="tab" id="t-other" aria-controls="p-other" aria-selected="false" tabindex="-1" data-type="other" data-wa-ar="" data-wa-en=""><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 10.5V20h16v-9.5M3 4h18l-1.3 5a2.6 2.6 0 0 1-5.1.3 2.6 2.6 0 0 1-5.2 0 2.6 2.6 0 0 1-5.1-.3z"/><path d="M10 20v-5h4v5"/></svg><span class="ar" lang="ar">محل تاني</span><span class="en" lang="en">Other shops</span></button>
+    </div>
+      <div class="panel" role="tabpanel" id="p-clothes" aria-labelledby="t-clothes" tabindex="0"><div class="pbody ar" lang="ar"><div><h3>سند لمحلات الملابس والأحذية</h3><p class="pain">موديلات كتير بمقاسات وألوان، وبياعين على الأرض، وزباين بترجع تبدّل.</p><div class="cta"><a class="btn primary" href="https://wa.me/201119638778" data-wa data-place="type_clothes" data-shop="clothes" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19z"/><path d="M9 10h6M9 13h4"/></svg>كلّمنا عن محل ملابس</a></div></div><ul class="checks"><li><b>كل موديل بمقاساته وألوانه</b>، ولكل واحد باركود ورصيد لوحده.</li><li><b>استبدال ومرتجع</b> بيظبطوا المخزون والحسابات لوحدهم.</li><li>البياع يدّي خصم لحد 10%، و<b>أكتر من كده محتاج PIN المدير</b>.</li><li><b>بياعين وعمولات</b>: تعرف مين باع إيه.</li><li>عروض <b>"اشتري X وخد Y"</b> بتتحسب لوحدها في الفاتورة، و<b>ليبل باركود</b> للقطع اللي مالهاش باركود.</li></ul></div><div class="pbody en" lang="en"><div><h3>Sanad for clothes and shoe shops</h3><p class="pain">Lots of styles in sizes and colours, sales staff on the floor, and customers coming back to exchange.</p><div class="cta"><a class="btn primary" href="https://wa.me/201119638778" data-wa data-place="type_clothes" data-shop="clothes" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19z"/><path d="M9 10h6M9 13h4"/></svg>Tell us about your clothes shop</a></div></div><ul class="checks"><li><b>Every style with its sizes and colours</b>, each with its own barcode and stock.</li><li><b>Exchanges and returns</b> update stock and accounts on their own.</li><li>Staff can give up to 10% off; <b>anything more needs the manager's PIN</b>.</li><li><b>Salespeople and commissions</b>: see who sold what.</li><li><b>"Buy X, get Y"</b> offers apply automatically, and you can print <b>barcode labels</b> for items without one.</li></ul></div></div>
+      <div class="panel" role="tabpanel" id="p-optical" aria-labelledby="t-optical" tabindex="0"><div class="pbody ar" lang="ar"><div><h3>سند لمحلات النضارات</h3><p class="pain">إطارات وعدسات وتركيب، وزبون بيرجعلك تاني.</p><div class="cta"><a class="btn primary" href="https://wa.me/201119638778" data-wa data-place="type_optical" data-shop="optical" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19z"/><path d="M9 10h6M9 13h4"/></svg>كلّمنا عن محل نضارات</a></div></div><ul class="checks"><li><b>الإطارات والعدسات</b> أصناف بباركود ورصيد لكل فرع.</li><li><b>التركيب والصيانة في نفس الفاتورة</b>، كعنصر مخصص أو كصنف خدمة من غير مخزون.</li><li><b>دليل عملاء</b>: اسم الزبون وموبايله على فاتورته، وتلاقي فواتيره بسهولة وقت المرتجع.</li><li><b>الموردين</b>: رصيد كل مورد وكشف حسابه ودفعاته.</li><li>تقرير <b>"الحسابات"</b> يقولك الكاش المتوقع في الدرج آخر اليوم.</li></ul></div><div class="pbody en" lang="en"><div><h3>Sanad for optical shops</h3><p class="pain">Frames, lenses and fitting, and customers who come back.</p><div class="cta"><a class="btn primary" href="https://wa.me/201119638778" data-wa data-place="type_optical" data-shop="optical" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19z"/><path d="M9 10h6M9 13h4"/></svg>Tell us about your optical shop</a></div></div><ul class="checks"><li><b>Frames and lenses</b> as items with a barcode and stock per branch.</li><li><b>Fitting and repairs on the same invoice</b>, as a custom line or a service item with no stock.</li><li><b>Customer directory</b>: the customer's name and phone on the invoice, easy to find again for a return.</li><li><b>Suppliers</b>: each supplier's balance, statement and payments.</li><li>The <b>Accounts</b> report shows the cash you should have in the drawer at the end of the day.</li></ul></div></div>
+      <div class="panel" role="tabpanel" id="p-mobile" aria-labelledby="t-mobile" tabindex="0"><div class="pbody ar" lang="ar"><div><h3>سند لمحلات الموبايلات والإكسسوارات</h3><p class="pain">أجهزة غالية، وإكسسوارات كتير، وصيانة جنب البيع.</p><div class="cta"><a class="btn primary" href="https://wa.me/201119638778" data-wa data-place="type_mobile" data-shop="mobile" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19z"/><path d="M9 10h6M9 13h4"/></svg>كلّمنا عن محل موبايلات</a></div></div><ul class="checks"><li><b>الصيانة والخدمات في نفس الفاتورة</b>، كعنصر مخصص أو صنف خدمة من غير مخزون.</li><li><b>الإكسسوارات بالباركود</b>، والمخزون بيتحسب لوحده مع كل بيع ومرتجع.</li><li><b>الكاشير مبيشوفش التكلفة ولا الربح</b>، ومقفول على شاشة البيع.</li><li><b>سجل نشاط باسم الموظف</b>: مين باع، ومين رجّع، ومين عدّل سعر.</li><li><b>الموردين</b>: استلام البضاعة، وكشف حساب ودفعات لكل مورد.</li></ul></div><div class="pbody en" lang="en"><div><h3>Sanad for phone and accessory shops</h3><p class="pain">Expensive devices, lots of accessories, and repairs alongside sales.</p><div class="cta"><a class="btn primary" href="https://wa.me/201119638778" data-wa data-place="type_mobile" data-shop="mobile" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19z"/><path d="M9 10h6M9 13h4"/></svg>Tell us about your phone shop</a></div></div><ul class="checks"><li><b>Repairs and services on the same invoice</b>, as a custom line or a service item with no stock.</li><li><b>Accessories by barcode</b>, with stock counted automatically on every sale and return.</li><li><b>Cashiers never see cost or profit</b>, and stay on the sales screen.</li><li><b>Activity log by staff name</b>: who sold, who refunded, who changed a price.</li><li><b>Suppliers</b>: receive goods, with a statement and payments for each supplier.</li></ul></div></div>
+      <div class="panel" role="tabpanel" id="p-grocery" aria-labelledby="t-grocery" tabindex="0"><div class="pbody ar" lang="ar"><div><h3>سند للسوبر ماركت والبقالة</h3><p class="pain">زحمة على الكاشير، وأصناف كتير، وبضاعة داخلة كل يوم.</p><div class="cta"><a class="btn primary" href="https://wa.me/201119638778" data-wa data-place="type_grocery" data-shop="grocery" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19z"/><path d="M9 10h6M9 13h4"/></svg>كلّمنا عن سوبر ماركت</a></div></div><ul class="checks"><li><b>بيع سريع بالباركود</b> واختصارات كيبورد للكاشير، وتعليق فاتورة والرجوع لها.</li><li><b>البيع بالباركود بيكمّل حتى لو النت قطع</b>، والفواتير بتترفع لوحدها لما يرجع.</li><li><b>استلام البضاعة</b> بيزوّد المخزون، والمستحق لكل مورد بيتسجل.</li><li><b>استيراد الأصناف من Excel</b> بدل ما تدخلها واحدة واحدة.</li><li><b>جرد وتسوية</b> لو الرصيد على الرف مختلف عن السيستم.</li></ul></div><div class="pbody en" lang="en"><div><h3>Sanad for supermarkets and grocery stores</h3><p class="pain">Queues at the till, lots of items, and new stock arriving every day.</p><div class="cta"><a class="btn primary" href="https://wa.me/201119638778" data-wa data-place="type_grocery" data-shop="grocery" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19z"/><path d="M9 10h6M9 13h4"/></svg>Tell us about your supermarket</a></div></div><ul class="checks"><li><b>Fast barcode selling</b> with keyboard shortcuts, and invoices you can put on hold and pick up again.</li><li><b>Barcode selling carries on when the internet drops</b>, and invoices upload on their own when it is back.</li><li><b>Receiving goods</b> adds to stock and records what you owe each supplier.</li><li><b>Import items from Excel</b> instead of entering them one by one.</li><li><b>Stock counts and adjustments</b> when the shelf differs from the system.</li></ul></div></div>
+      <div class="panel" role="tabpanel" id="p-beauty" aria-labelledby="t-beauty" tabindex="0"><div class="pbody ar" lang="ar"><div><h3>سند لمحلات التجميل والعطور</h3><p class="pain">أصناف صغيرة وقيمتها عالية، وعروض كتير طول السنة.</p><div class="cta"><a class="btn primary" href="https://wa.me/201119638778" data-wa data-place="type_beauty" data-shop="beauty" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19z"/><path d="M9 10h6M9 13h4"/></svg>كلّمنا عن محل مستحضرات تجميل وعطور</a></div></div><ul class="checks"><li><b>حملات خصم وعروض</b> بفترة بداية ونهاية، وتشوف أداء كل عرض.</li><li><b>أي خصم فوق 10% محتاج PIN المدير</b>، والكاشير مبيشوفش التكلفة ولا الربح.</li><li><b>المخزون بيتحسب لوحده</b>، وتعمل جرد وتسوية لو في فرق.</li><li><b>سجل نشاط باسم الموظف</b> لكل بيع ومرتجع وتعديل.</li><li><b>لوحة قيادة</b> بالمبيعات وصافي الربح والخصومات اللي اتدّت.</li></ul></div><div class="pbody en" lang="en"><div><h3>Sanad for beauty and perfume shops</h3><p class="pain">Small, high-value items and offers all year round.</p><div class="cta"><a class="btn primary" href="https://wa.me/201119638778" data-wa data-place="type_beauty" data-shop="beauty" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19z"/><path d="M9 10h6M9 13h4"/></svg>Tell us about your beauty and perfume shop</a></div></div><ul class="checks"><li><b>Discount campaigns and offers</b> with start and end dates, and how each one performed.</li><li><b>Any discount over 10% needs the manager's PIN</b>, and cashiers never see cost or profit.</li><li><b>Stock is counted for you</b>, with stock counts and adjustments when something is off.</li><li><b>Activity log by staff name</b> for every sale, return and change.</li><li>A <b>dashboard</b> with sales, net profit and the discounts given.</li></ul></div></div>
+      <div class="panel" role="tabpanel" id="p-other" aria-labelledby="t-other" tabindex="0"><div class="pbody ar" lang="ar"><div><h3>سند لأي محل تجزئة</h3><p class="pain">مكتبة، أدوات منزلية، لعب أطفال، أو أي محل بيبيع بالقطعة.</p><div class="cta"><a class="btn primary" href="https://wa.me/201119638778" data-wa data-place="type_other" data-shop="other" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19z"/><path d="M9 10h6M9 13h4"/></svg>كلّمنا عن محلك</a></div></div><ul class="checks"><li><b>كاشير وفواتير مطبوعة</b>، ومرتجعات واستبدال.</li><li><b>مخزون وموردين ومصروفات</b> في مكان واحد.</li><li>تقرير <b>"الحسابات"</b> بالكاش المتوقع، و<b>صافي الربح</b> لو سجّلت التكلفة.</li><li><b>فروع متعددة</b>، وكل فرع أرقامه منفصلة وتتابعها من موبايلك.</li><li>مش متأكد إنه مناسب؟ <b>كلمنا وقولنا عن محلك</b> ونرد عليك بصراحة.</li></ul></div><div class="pbody en" lang="en"><div><h3>Sanad for any retail shop</h3><p class="pain">Stationery, homeware, toys, or any shop that sells by the piece.</p><div class="cta"><a class="btn primary" href="https://wa.me/201119638778" data-wa data-place="type_other" data-shop="other" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19z"/><path d="M9 10h6M9 13h4"/></svg>Tell us about your shop</a></div></div><ul class="checks"><li><b>Point of sale and printed receipts</b>, with returns and exchanges.</li><li><b>Stock, suppliers and expenses</b> in one place.</li><li>The <b>Accounts</b> report with expected cash, and <b>net profit</b> when you record costs.</li><li><b>Multiple branches</b>, each with its own numbers, followed from your phone.</li><li>Not sure it fits? <b>Tell us about your shop</b> and we will give you a straight answer.</li></ul></div></div>
+  </div>
+</section>
+
+<div class="wrap">
   <section class="section" id="screens" aria-labelledby="sc-h">
-    <h2 id="sc-h"><span class="ar">شوف سند وهو شغال</span><span class="en">See Sanad at work</span></h2>
-    <p class="lead ar" lang="ar">لقطات حقيقية من النظام. اضغط على أي صورة لتكبيرها.</p>
+    <h2 class="title" id="sc-h"><span class="ar" lang="ar">شوف سند وهو شغال</span><span class="en" lang="en">See Sanad at work</span></h2>
+    <p class="lead ar" lang="ar">لقطات حقيقية من السيستم. دوس على أي صورة تكبّرها.</p>
     <p class="lead en" lang="en">Real screenshots from the system. Tap any image to enlarge it.</p>
     <div class="shots">
-      <figure class="shot big">
-        <a href="brand/shot-pos.webp" data-zoom target="_blank" rel="noopener"><img src="brand/shot-pos.webp" width="1600" height="912" alt="شاشة البيع في سند / Sanad point-of-sale screen"></a>
-        <figcaption><span class="ar">شاشة البيع: أصناف الفرع، السلة، الخصم التلقائي من العروض، وطرق الدفع.</span><span class="en">The sales screen: branch items, basket, automatic offer discounts, and payment methods.</span></figcaption>
+      <figure class="shot">
+        <a class="frame" href="brand/shot-dashboard.webp" data-zoom target="_blank" rel="noopener"><span class="chrome" aria-hidden="true"><i></i><i></i><i></i></span><img src="brand/shot-dashboard.webp" width="1600" height="956" loading="lazy" alt="لوحة المبيعات والأرباح في سند / Sanad sales and profit dashboard"></a>
+        <figcaption><span class="ar" lang="ar">المبيعات والربح والمصروفات والمرتجعات في شاشة واحدة.</span><span class="en" lang="en">Sales, profit, expenses and returns on one screen.</span></figcaption>
       </figure>
       <figure class="shot">
-        <a href="brand/shot-dashboard.webp" data-zoom target="_blank" rel="noopener"><img src="brand/shot-dashboard.webp" width="1600" height="956" loading="lazy" alt="لوحة المبيعات والأرباح في سند / Sanad sales and profit dashboard"></a>
-        <figcaption><span class="ar">المبيعات والربح والمصروفات والمرتجعات في شاشة واحدة.</span><span class="en">Sales, profit, expenses and returns on one screen.</span></figcaption>
+        <a class="frame" href="brand/shot-cash.webp" data-zoom target="_blank" rel="noopener"><span class="chrome" aria-hidden="true"><i></i><i></i><i></i></span><img src="brand/shot-cash.webp" width="1600" height="956" loading="lazy" alt="الكاش المتوقع في الدرج وأداء الكاشيرز / Expected drawer cash and cashier performance"></a>
+        <figcaption><span class="ar" lang="ar">الكاش المتوقع في الدرج، وتسوية الكاش، وأعلى الكاشيرز مبيعًا.</span><span class="en" lang="en">Expected cash in the drawer, the cash reconciliation, and top cashiers by sales.</span></figcaption>
       </figure>
-      <figure class="shot">
-        <a href="brand/shot-cash.webp" data-zoom target="_blank" rel="noopener"><img src="brand/shot-cash.webp" width="1600" height="956" loading="lazy" alt="الكاش المتوقع في الدرج وأداء الكاشيرز / Expected drawer cash and cashier performance"></a>
-        <figcaption><span class="ar">الكاش المتوقع في الدرج، وتسوية الكاش، وأعلى الكاشيرز مبيعًا.</span><span class="en">Expected cash in the drawer, the cash reconciliation, and top cashiers by sales.</span></figcaption>
-      </figure>
-    </div>
-  </section>
-
-  <section class="section" id="how" aria-labelledby="how-h">
-    <h2 id="how-h"><span class="ar">إزاي تبدأ</span><span class="en">How to get started</span></h2>
-    <p class="lead ar" lang="ar">تلات خطوات، وكلها بتتم معانا.</p>
-    <p class="lead en" lang="en">Three steps, and we handle all of them with you.</p>
-    <div class="steps ar" lang="ar">
-      <div><span class="n">1</span><h3>تتواصل معنا</h3><p>كلمنا على واتساب وقولنا عن محلك: كام فرع وكام شخص بيشتغل.</p></div>
-      <div><span class="n">2</span><h3>نتفق</h3><p>نرد على أسئلتك ونفعّل لك فترة التجربة.</p></div>
-      <div><span class="n">3</span><h3>نجهّز حسابك</h3><p>فريق سند ينشئ الحساب ويبعتلك رابط التفعيل، وإنت تحدد الباسورد بنفسك.</p></div>
-    </div>
-    <div class="steps en" lang="en">
-      <div><span class="n">1</span><h3>Message us</h3><p>Tell us about your shop on WhatsApp: how many branches and how many people work there.</p></div>
-      <div><span class="n">2</span><h3>Agree on the plan</h3><p>We answer your questions and set up your trial.</p></div>
-      <div><span class="n">3</span><h3>We set up your account</h3><p>The Sanad team creates the account and sends you an activation link, and you choose your own password.</p></div>
     </div>
   </section>
 
   <section class="section" id="features" aria-labelledby="feat-h">
-    <h2 id="feat-h"><span class="ar">ماذا يقدّم سند</span><span class="en">What Sanad does</span></h2>
-    <div class="feat ar" lang="ar">
-      <div><h3>نقطة بيع سريعة</h3><p>بيع بالباركود، مع خصومات وعروض تلقائية، وطباعة إيصال للعميل.</p></div>
-      <div><h3>استمرار البيع بدون إنترنت</h3><p>لا يتوقف المحل عند انقطاع الإنترنت، وتُرفع الفواتير تلقائيًا عند عودته.</p></div>
-      <div><h3>مخزون لكل فرع</h3><p>متابعة المخزون والأصناف لكل فرع على حدة، مع تنبيهات النقص.</p></div>
-      <div><h3>الموردون</h3><p>تسجيل البضاعة الواردة ومتابعة المستحق لكل مورد.</p></div>
-      <div><h3>الفواتير والمرتجعات</h3><p>سجل فواتير سهل البحث، ومرتجعات تُحدّث المخزون والحسابات.</p></div>
-      <div><h3>مصروفات وحسابات اليوم</h3><p>سجّل المصروفات وتابع حسابات اليوم من شاشة واحدة.</p></div>
-      <div><h3>تقارير</h3><p>تقارير للمبيعات والمخزون وأداء الفريق، قابلة للتصدير.</p></div>
-      <div><h3>فروع وصلاحيات</h3><p>أدر عدة فروع وفريق عمل، وحدد ما يراه كل شخص.</p></div>
-      <div><h3>نسخ احتياطي</h3><p>حافظ على نسخة احتياطية من بياناتك، مع خيار الربط مع Google Sheets.</p></div>
-      <div><h3>عربي وإنجليزي</h3><p>واجهة كاملة باللغتين.</p></div>
-    </div>
-    <div class="feat en" lang="en">
-      <div><h3>Fast point of sale</h3><p>Sell by barcode, with discounts and automatic offers, and print a receipt for the customer.</p></div>
-      <div><h3>Keep selling offline</h3><p>The shop doesn't stop when the internet drops, and invoices upload automatically when it returns.</p></div>
-      <div><h3>Stock per branch</h3><p>Follow stock and items branch by branch, with low-stock alerts.</p></div>
-      <div><h3>Suppliers</h3><p>Record incoming goods and track what you owe each supplier.</p></div>
-      <div><h3>Invoices and returns</h3><p>A searchable invoice history, and returns that keep stock and accounts up to date.</p></div>
-      <div><h3>Expenses and daily accounts</h3><p>Log expenses and follow the day's accounts from one screen.</p></div>
-      <div><h3>Reports</h3><p>Reports on sales, stock and team performance, ready to export.</p></div>
-      <div><h3>Branches and permissions</h3><p>Run several branches and a team, and decide what each person can see.</p></div>
-      <div><h3>Backups</h3><p>Keep a backup copy of your data, with an optional Google Sheets connection.</p></div>
-      <div><h3>Arabic and English</h3><p>A complete interface in both languages.</p></div>
+    <p class="kicker"><span class="ar" lang="ar">المميزات</span><span class="en" lang="en">Features</span></p>
+    <h2 class="title" id="feat-h"><span class="ar" lang="ar">كل اللي محلك محتاجه في سيستم واحد</span><span class="en" lang="en">Everything your shop needs in one system</span></h2>
+    <p class="lead ar" lang="ar">من أول ما الزبون يدفع لحد ما تقفل حسابات اليوم.</p>
+    <p class="lead en" lang="en">From the moment a customer pays to closing the day's accounts.</p>
+    <div class="groups">
+      <article class="group"><header><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 2.5h12v19l-3-2-3 2-3-2-3 2z"/><path d="M9 7.5h6M9 11h6M9 14.5h4"/></svg></span><h3><span class="ar" lang="ar">البيع والفواتير</span><span class="en" lang="en">Selling and invoices</span></h3></header><ul class="ar" lang="ar"><li><b>بيع بالباركود</b> مع اختصارات كيبورد، وتعليق فاتورة والرجوع لها.</li><li><b>العروض والخصومات بتتحسب لوحدها</b> في الفاتورة، ومنها "اشتري X وخد Y".</li><li><b>إيصال مطبوع</b> للعميل، و<b>ليبل باركود</b> للأصناف.</li><li><b>البيع بالباركود بيكمّل حتى لو النت قطع</b>، والفواتير بتترفع لوحدها لما يرجع.</li><li><b>مرتجعات واستبدال</b> بيظبطوا المخزون والحسابات، و<b>عنصر مخصص</b> للصيانة والخدمات.</li></ul><ul class="en" lang="en"><li><b>Barcode selling</b> with keyboard shortcuts, and invoices you can put on hold.</li><li><b>Offers and discounts apply automatically</b>, including "buy X, get Y".</li><li><b>Printed receipts</b> for customers and <b>barcode labels</b> for items.</li><li><b>Barcode selling carries on when the internet drops</b>; invoices upload once it is back.</li><li><b>Returns and exchanges</b> that keep stock and accounts right, and <b>custom lines</b> for repairs and services.</li></ul></article>
+      <article class="group"><header><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m3 7.5 9-4.5 9 4.5v9L12 21l-9-4.5z"/><path d="m3 7.5 9 4.5 9-4.5M12 12v9"/></svg></span><h3><span class="ar" lang="ar">المخزون والموردين</span><span class="en" lang="en">Stock and suppliers</span></h3></header><ul class="ar" lang="ar"><li><b>مخزون كل فرع لوحده</b>، وبيتحسب لوحده مع كل بيع ومرتجع.</li><li><b>أصناف بمقاسات وألوان</b>، ولكل واحد باركود ورصيد.</li><li><b>استلام البضاعة</b>، ورصيد كل مورد وكشف حسابه ودفعاته.</li><li><b>جرد وتسوية</b>، و<b>استيراد الأصناف من Excel</b>.</li></ul><ul class="en" lang="en"><li><b>Stock for each branch</b>, counted automatically with every sale and return.</li><li><b>Items in sizes and colours</b>, each with its own barcode and stock.</li><li><b>Goods received</b>, and each supplier's balance, statement and payments.</li><li><b>Stock counts and adjustments</b>, and <b>item import from Excel</b>.</li></ul></article>
+      <article class="group"><header><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 20V11M10 20V5M16 20v-7M21 20H3"/></svg></span><h3><span class="ar" lang="ar">الفلوس والتقارير</span><span class="en" lang="en">Money and reports</span></h3></header><ul class="ar" lang="ar"><li>تقرير <b>"الحسابات"</b>: الكاش المتوقع في الدرج آخر اليوم.</li><li><b>لوحة قيادة</b> بالمبيعات وصافي الربح والخصومات اللي اتدّت.</li><li><b>مصروفات ببنود</b>، وكل جنيه داخل أو خارج بيتسجل.</li><li><b>تقارير</b> المبيعات والمخزون والموردين والبياعين، تتصدّر Excel وتوصلك على الإيميل.</li></ul><ul class="en" lang="en"><li>The <b>Accounts</b> report: the cash you should have in the drawer at the end of the day.</li><li>A <b>dashboard</b> with sales, net profit and the discounts given.</li><li><b>Expenses by category</b>; every pound in or out is recorded.</li><li><b>Reports</b> on sales, stock, suppliers and salespeople, exported to Excel or sent by email.</li></ul></article>
+      <article class="group"><header><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M16 4.5a3.5 3.5 0 0 1 0 7M18 14a6 6 0 0 1 3.5 6"/></svg></span><h3><span class="ar" lang="ar">الفريق والأمان</span><span class="en" lang="en">Team and security</span></h3></header><ul class="ar" lang="ar"><li><b>فروع متعددة</b>، وكل فرع أرقامه منفصلة وتتابعها من موبايلك.</li><li><b>صلاحيات لكل دور</b>: الكاشير مبيشوفش التكلفة ولا الربح.</li><li>خصم الكاشير لحد 10%، و<b>أكتر من كده محتاج PIN المدير</b>.</li><li><b>سجل نشاط باسم الموظف</b>، و<b>بياعين بعمولاتهم</b>، و<b>دليل عملاء</b>.</li><li><b>نسخ احتياطي مشفّر</b>، وربط اختياري مع Google Sheets، وواجهة كاملة عربي وإنجليزي.</li></ul><ul class="en" lang="en"><li><b>Multiple branches</b>, each with its own numbers, followed from your phone.</li><li><b>Permissions by role</b>: cashiers never see cost or profit.</li><li>Cashier discounts up to 10%; <b>more needs the manager's PIN</b>.</li><li><b>Activity log by staff name</b>, <b>salespeople and commissions</b>, and a <b>customer directory</b>.</li><li><b>Encrypted backups</b>, an optional Google Sheets sync, and a full Arabic and English interface.</li></ul></article>
     </div>
   </section>
+</div>
 
+<section class="section alt" id="how" aria-labelledby="how-h">
+  <div class="wrap">
+    <h2 class="title" id="how-h"><span class="ar" lang="ar">إزاي تبدأ</span><span class="en" lang="en">How to get started</span></h2>
+    <p class="lead ar" lang="ar">تلات خطوات، وكلها بتتم معانا.</p>
+    <p class="lead en" lang="en">Three steps, and we handle all of them with you.</p>
+    <div class="steps ar" lang="ar">
+      <div><span class="n">1</span><h3>تتواصل معانا</h3><p>كلمنا على واتساب وقولنا عن محلك: نوعه، وكام فرع، وكام شخص بيشتغل.</p></div>
+      <div><span class="n">2</span><h3>نتفق</h3><p>نرد على أسئلتك، ونوريك السيستم، ونفعّل لك تجربة 14 يوم.</p></div>
+      <div><span class="n">3</span><h3>نجهّز حسابك</h3><p>فريق سند ينشئ الحساب ويبعتلك رابط التفعيل، وإنت تحدد الباسورد بنفسك.</p></div>
+    </div>
+    <div class="steps en" lang="en">
+      <div><span class="n">1</span><h3>Message us</h3><p>Tell us about your shop on WhatsApp: what you sell, how many branches, and how many people work there.</p></div>
+      <div><span class="n">2</span><h3>Agree on the plan</h3><p>We answer your questions, show you the system, and set up a 14-day trial.</p></div>
+      <div><span class="n">3</span><h3>We set up your account</h3><p>The Sanad team creates the account and sends you an activation link, and you choose your own password.</p></div>
+    </div>
+  </div>
+</section>
+
+<div class="wrap">
   <section class="section" id="video" aria-labelledby="v-h">
-    <h2 id="v-h"><span class="ar">اتعلّم السيستم من الفيديو</span><span class="en">Learn the system from the video</span></h2>
+    <h2 class="title" id="v-h"><span class="ar" lang="ar">اتعلّم السيستم من الفيديو</span><span class="en" lang="en">Learn the system from the video</span></h2>
     <p class="lead ar" lang="ar">فيديو بيشرح سند من الأول للآخر، لو عايز تشوف كل حاجة قبل ما تتواصل معانا.</p>
     <p class="lead en" lang="en">A video that walks through Sanad from start to finish, if you want to see everything before you contact us.</p>
     <div class="video" id="yt" data-id="TVxB02lwr6Y">
@@ -353,38 +244,31 @@ dialog#lb::backdrop{background:rgba(9,40,35,.84)}
         <span class="play" aria-hidden="true"></span>
       </a>
     </div>
-    <p class="video-link"><a href="https://youtu.be/TVxB02lwr6Y" data-track="YouTubeClick" target="_blank" rel="noopener"><span class="ar">افتح الفيديو على يوتيوب</span><span class="en">Open the video on YouTube</span></a></p>
+    <p class="video-link"><a href="https://youtu.be/TVxB02lwr6Y" data-track="YouTubeClick" target="_blank" rel="noopener"><span class="ar" lang="ar">افتح الفيديو على يوتيوب</span><span class="en" lang="en">Open the video on YouTube</span></a></p>
   </section>
 
   <section class="section" id="faq" aria-labelledby="faq-h">
-    <h2 id="faq-h"><span class="ar">أسئلة شائعة</span><span class="en">Common questions</span></h2>
-    <div class="faq ar" lang="ar">
-      <details><summary>في تجربة؟</summary><p>أيوه، في تجربة 14 يوم. كلمنا على واتساب ونفعّل لك الحساب.</p></details>
-      <details><summary>أقدر أسجّل وأبدأ بنفسي؟</summary><p>لا. الحسابات بينشئها فريق سند بعد الاتفاق مع صاحب المحل، وبعدها بيوصلك رابط تفعيل تحدد منه الباسورد بنفسك.</p></details>
-      <details><summary>بيشتغل على أنهي أجهزة؟</summary><p>على أي جهاز فيه متصفح حديث: كمبيوتر أو تابلت أو موبايل. مفيش برنامج تنزّله.</p></details>
-      <details><summary>لو النت فصل في المحل؟</summary><p>البيع بالباركود بيكمّل عادي، والفواتير بتتّرفع لوحدها أول ما النت يرجع.</p></details>
-      <details><summary>الاشتراك إزاي؟</summary><p>الاشتراك سنوي. كلمنا على واتساب ونفهمك التفاصيل والسعر.</p></details>
-      <details><summary>بيانات كل فرع منفصلة؟</summary><p>أيوه. كل فرع له مخزونه وفواتيره، وصاحب المحل بيحدد صلاحيات كل موظف، وفيه نسخ احتياطي لبياناتك.</p></details>
-    </div>
-    <div class="faq en" lang="en">
-      <details><summary>Is there a trial?</summary><p>Yes, a 14-day trial. Message us on WhatsApp and we will set up your account.</p></details>
-      <details><summary>Can I sign up and start on my own?</summary><p>No. Accounts are created by the Sanad team after an agreement with the shop owner. You then receive an activation link where you choose your own password.</p></details>
-      <details><summary>Which devices does it run on?</summary><p>Any device with a modern browser: computer, tablet or phone. There is nothing to install.</p></details>
-      <details><summary>What if the internet drops in the shop?</summary><p>Selling by barcode carries on as normal, and invoices upload on their own once the internet is back.</p></details>
-      <details><summary>How does the subscription work?</summary><p>It is an annual subscription. Message us on WhatsApp and we will walk you through the details and the price.</p></details>
-      <details><summary>Is each branch's data kept separate?</summary><p>Yes. Each branch has its own stock and invoices, the shop owner sets what each team member can see, and your data is backed up.</p></details>
-    </div>
+    <h2 class="title" id="faq-h"><span class="ar" lang="ar">أسئلة شائعة</span><span class="en" lang="en">Common questions</span></h2>
+    <div class="faq ar" lang="ar"><details><summary>في تجربة؟</summary><p>أيوه، في تجربة 14 يوم. كلمنا على واتساب ونفعّل لك الحساب.</p></details><details><summary>ينفع لنوع محلي؟</summary><p>سند معمول لمحلات التجزئة: ملابس، نضارات، موبايلات، سوبر ماركت، تجميل، مكتبات وغيرهم. ولو محلك فيه خدمات زي الصيانة أو التركيب تقدر تكتبها في نفس الفاتورة. مش متأكد؟ كلمنا وقولنا عن محلك.</p></details><details><summary>أقدر أسجّل وأبدأ بنفسي؟</summary><p>لا. الحسابات بينشئها فريق سند بعد الاتفاق مع صاحب المحل، وبعدها بيوصلك رابط تفعيل تحدد منه الباسورد بنفسك.</p></details><details><summary>بيشتغل على أنهي أجهزة؟ ومحتاج طابعة معينة؟</summary><p>على أي جهاز فيه متصفح حديث: كمبيوتر أو تابلت أو موبايل، ومفيش برنامج تنزّله. الإيصال والليبل بيتطبعوا من المتصفح، وقبل ما تشتري طابعة كلمنا نتأكد إنها مناسبة. احنا بنبيع السيستم بس، ولو محتاج أجهزة بنوصلك بناس بأسعار مناسبة.</p></details><details><summary>لو النت فصل في المحل؟</summary><p>البيع بالباركود بيكمّل عادي، والفواتير بتتّرفع لوحدها أول ما النت يرجع.</p></details><details><summary>الكاشير هيشوف أرباحي؟</summary><p>لا. الكاشير مقفول على شاشة البيع، ومبيشوفش التكلفة ولا الربح ولا التقارير، وكل عملية بتتسجل باسم الموظف اللي عملها.</p></details><details><summary>أقدر أنقل أصنافي من Excel؟</summary><p>أيوه، تقدر تستورد الأصناف من ملف Excel أو CSV بدل ما تدخلها واحدة واحدة.</p></details><details><summary>الاشتراك إزاي؟</summary><p>الاشتراك سنوي. كلمنا على واتساب ونفهمك التفاصيل والسعر.</p></details><details><summary>بيانات كل فرع منفصلة؟</summary><p>أيوه. كل فرع له مخزونه وفواتيره، وصاحب المحل بيحدد صلاحيات كل موظف، وفيه نسخ احتياطي لبياناتك.</p></details></div>
+    <div class="faq en" lang="en"><details><summary>Is there a trial?</summary><p>Yes, a 14-day trial. Message us on WhatsApp and we will set up your account.</p></details><details><summary>Will it suit my kind of shop?</summary><p>Sanad is built for retail shops: clothes, optical, phones, supermarkets, beauty, stationery and more. If you also sell services such as repairs or fitting, they go on the same invoice. Not sure? Tell us about your shop.</p></details><details><summary>Can I sign up and start on my own?</summary><p>No. Accounts are created by the Sanad team after an agreement with the shop owner. You then receive an activation link where you choose your own password.</p></details><details><summary>Which devices does it run on, and do I need a particular printer?</summary><p>Any device with a modern browser: computer, tablet or phone, with nothing to install. Receipts and labels print from the browser; talk to us before you buy a printer so we can check it suits you. We sell the system only, and if you need hardware we can put you in touch with sellers at fair prices.</p></details><details><summary>What if the internet drops in the shop?</summary><p>Selling by barcode carries on as normal, and invoices upload on their own once the internet is back.</p></details><details><summary>Will my cashiers see my profit?</summary><p>No. Cashiers stay on the sales screen and never see cost, profit or reports, and every action is logged under the name of the person who did it.</p></details><details><summary>Can I bring my items over from Excel?</summary><p>Yes, you can import items from an Excel or CSV file instead of entering them one by one.</p></details><details><summary>How does the subscription work?</summary><p>It is an annual subscription. Message us on WhatsApp and we will walk you through the details and the price.</p></details><details><summary>Is each branch's data kept separate?</summary><p>Yes. Each branch has its own stock and invoices, the shop owner sets what each team member can see, and your data is backed up.</p></details></div>
   </section>
 
   <section class="section" id="contact" aria-labelledby="c-h">
-    <h2 id="c-h"><span class="ar">تواصل معنا</span><span class="en">Get in touch</span></h2>
-    <p class="lead ar" lang="ar">للاشتراك أو التجربة أو أي استفسار، أسرع طريقة هي واتساب. وتقدر تتواصل بأي وسيلة تناسبك.</p>
-    <p class="lead en" lang="en">To subscribe, try Sanad, or ask anything, WhatsApp is the fastest way. You can also reach us whichever way suits you.</p>
-    <div class="cta">
-      <a class="btn primary big" href="https://wa.me/201119638778" data-wa data-place="contact" target="_blank" rel="noopener"><span class="ar">واتساب</span><span class="en">WhatsApp</span></a>
-      <a class="btn ghost" href="mailto:contact@sanad-pos.com" data-track="EmailClick">contact@sanad-pos.com</a>
-      <a class="btn ghost" href="https://www.facebook.com/Sanadpos.eg" data-track="FacebookClick" target="_blank" rel="noopener">Facebook</a>
-      <a class="btn ghost" href="https://www.instagram.com/sanadpos.eg/" data-track="InstagramClick" target="_blank" rel="noopener">Instagram</a>
+    <div class="band">
+      <div>
+        <h2 id="c-h"><span class="ar" lang="ar">جاهز تجرّب سند في محلك؟</span><span class="en" lang="en">Ready to try Sanad in your shop?</span></h2>
+        <p class="ar" lang="ar">ابعتلنا على واتساب، قولنا نوع محلك وعدد الفروع، ونوريك السيستم ونفعّل لك تجربة 14 يوم.</p>
+        <p class="en" lang="en">Message us on WhatsApp with your kind of shop and number of branches, and we will show you the system and set up a 14-day trial.</p>
+      </div>
+      <div class="cta">
+        <a class="btn light big" href="https://wa.me/201119638778" data-wa data-place="contact" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19z"/><path d="M9 10h6M9 13h4"/></svg><span class="ar" lang="ar">كلمنا على واتساب</span><span class="en" lang="en">WhatsApp us</span></a>
+      </div>
+      <div class="other">
+        <span><span class="ar" lang="ar">أو تواصل معانا:</span><span class="en" lang="en">Or reach us:</span></span>
+        <a href="mailto:contact@sanad-pos.com" data-track="EmailClick">contact@sanad-pos.com</a>
+        <a href="https://www.facebook.com/Sanadpos.eg" data-track="FacebookClick" target="_blank" rel="noopener">Facebook</a>
+        <a href="https://www.instagram.com/sanadpos.eg/" data-track="InstagramClick" target="_blank" rel="noopener">Instagram</a>
+      </div>
     </div>
   </section>
 
@@ -393,26 +277,30 @@ dialog#lb::backdrop{background:rgba(9,40,35,.84)}
       <div class="ar" lang="ar">
         <h2 id="g-h">الربط مع Google (اختياري)</h2>
         <p>يمكن لصاحب المتجر تفعيل مزامنة نسخة احتياطية من تقارير متجره إلى ملف Google Sheets في حسابه الشخصي. لا يصل سند إلا إلى الملف الذي ينشئه بنفسه، ولا يقرأ أي ملف آخر في Google Drive. يمكن إلغاء الربط في أي وقت.</p>
-        <p>التفاصيل الكاملة في <a href="privacy.html">سياسة الخصوصية</a>.</p>
+        <p>التفاصيل الكاملة في <a href="privacy.html#google-ar">سياسة الخصوصية</a>.</p>
       </div>
       <div class="en" lang="en">
         <h2>Google integration (optional)</h2>
         <p>A shop owner can turn on a sync that writes a backup copy of the shop's reports to a Google Sheets file in the owner's own Google account. Sanad can reach only the file it creates itself and never reads any other file in Google Drive. The connection can be revoked at any time.</p>
-        <p>Full details are in the <a href="privacy.html">Privacy Policy</a>.</p>
+        <p>Full details are in the <a href="privacy.html#google">Privacy Policy</a>.</p>
       </div>
     </div>
   </section>
-
 </div>
 </main>
 
 <footer class="foot">
   <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Sanad-POS">
+      <img class="mark" src="brand/logo-mark.png" alt="" width="26" height="28">
+      <img class="word ar" src="brand/logo-ar.png" alt="سند" width="51" height="22">
+      <img class="word en" src="brand/logo-en.png" alt="Sanad" width="67" height="22">
+    </a>
     <nav aria-label="Footer">
-      <a href="privacy.html"><span class="ar">سياسة الخصوصية</span><span class="en">Privacy Policy</span></a>
-      <a href="terms.html"><span class="ar">شروط الاستخدام</span><span class="en">Terms of Service</span></a>
+      <a href="privacy.html"><span class="ar" lang="ar">سياسة الخصوصية</span><span class="en" lang="en">Privacy Policy</span></a>
+      <a href="terms.html"><span class="ar" lang="ar">شروط الاستخدام</span><span class="en" lang="en">Terms of Service</span></a>
       <a href="mailto:contact@sanad-pos.com" data-track="EmailClick">contact@sanad-pos.com</a>
-      <a href="https://wa.me/201119638778" data-wa data-place="footer" target="_blank" rel="noopener"><span class="ar">واتساب</span><span class="en">WhatsApp</span></a>
+      <a href="https://wa.me/201119638778" data-wa data-place="footer" target="_blank" rel="noopener"><span class="ar" lang="ar">واتساب</span><span class="en" lang="en">WhatsApp</span></a>
       <a href="https://www.facebook.com/Sanadpos.eg" data-track="FacebookClick" target="_blank" rel="noopener">Facebook</a>
       <a href="https://www.instagram.com/sanadpos.eg/" data-track="InstagramClick" target="_blank" rel="noopener">Instagram</a>
     </nav>
@@ -426,17 +314,18 @@ dialog#lb::backdrop{background:rgba(9,40,35,.84)}
 </dialog>
 
 <div class="sticky-wa">
-  <a class="btn primary" href="https://wa.me/201119638778" data-wa data-place="sticky" target="_blank" rel="noopener"><span class="ar">كلمنا على واتساب</span><span class="en">Message us on WhatsApp</span></a>
+  <a class="btn primary" href="https://wa.me/201119638778" data-wa data-place="sticky" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19z"/><path d="M9 10h6M9 13h4"/></svg><span class="ar" lang="ar">كلمنا على واتساب</span><span class="en" lang="en">Message us on WhatsApp</span></a>
 </div>
 
 <script>
-/* قياس الأحداث + رسالة واتساب جاهزة بمصدر الإعلان */
+/* قياس الأحداث + رسالة واتساب جاهزة بمصدر الإعلان ونوع المحل */
 (function () {
   var NUM = '201119638778';
 
   function safe(fn) { try { fn(); } catch (e) {} }
   function fb(kind, name, params) { safe(function () { if (window.fbq) fbq(kind, name, params || {}); }); }
   function cl(name) { safe(function () { if (window.clarity) clarity('event', name); }); }
+  function isEn() { return document.documentElement.getAttribute('data-lang') === 'en'; }
 
   // مصدر الزيارة من روابط الإعلان (utm_source / utm_content أو utm_campaign)
   var ref = '';
@@ -448,10 +337,19 @@ dialog#lb::backdrop{background:rgba(9,40,35,.84)}
   safe(function () { if (window.clarity && ref) clarity('set', 'ad_ref', ref); });
   safe(function () { if (window.clarity) clarity('set', 'lang', document.documentElement.lang); });
 
-  function waUrl() {
-    var en = document.documentElement.getAttribute('data-lang') === 'en';
+  // نوع المحل اللي الزائر اختاره (لو اختار)
+  var chosen = null;
+  function shopLabel(id) {
+    var b = id && document.getElementById('t-' + id);
+    return b ? b.getAttribute(isEn() ? 'data-wa-en' : 'data-wa-ar') : '';
+  }
+
+  function waUrl(shopId) {
+    var en = isEn();
+    var shop = shopLabel(shopId || chosen);
     var text;
-    if (ref) text = en ? "Hi, I saw the Sanad ad and I'd like to know more" : 'أهلاً، شفت إعلان سند وعايز أعرف أكتر';
+    if (shop) text = en ? "Hi, I have " + shop + " and I'd like to know more about Sanad" : 'أهلاً، عندي ' + shop + ' وعايز أعرف أكتر عن سند';
+    else if (ref) text = en ? "Hi, I saw the Sanad ad and I'd like to know more" : 'أهلاً، شفت إعلان سند وعايز أعرف أكتر';
     else text = en ? "Hi, I'd like to know more about Sanad" : 'أهلاً، عايز أعرف أكتر عن سند';
     if (ref) text += ' [' + ref + ']';
     return 'https://wa.me/' + NUM + '?text=' + encodeURIComponent(text);
@@ -463,7 +361,7 @@ dialog#lb::backdrop{background:rgba(9,40,35,.84)}
 
     if (a.hasAttribute('data-wa')) {
       var place = a.getAttribute('data-place') || 'unknown';
-      a.setAttribute('href', waUrl());
+      a.setAttribute('href', waUrl(a.getAttribute('data-shop')));
       fb('track', 'Contact', { content_name: 'whatsapp_' + place });
       cl('whatsapp_click');
       safe(function () { if (window.clarity) clarity('set', 'wa_place', place); });
@@ -472,6 +370,44 @@ dialog#lb::backdrop{background:rgba(9,40,35,.84)}
     var t = a.getAttribute('data-track');
     if (t) { fb('trackCustom', t); cl(t); }
   }, true);
+
+  // اختيار نوع المحل
+  var tabs = Array.prototype.slice.call(document.querySelectorAll('.types [role="tab"]'));
+  function select(tab, focus, byUser) {
+    tabs.forEach(function (t) {
+      var on = t === tab;
+      t.setAttribute('aria-selected', on ? 'true' : 'false');
+      t.tabIndex = on ? 0 : -1;
+      var p = document.getElementById(t.getAttribute('aria-controls'));
+      if (p) p.hidden = !on;
+    });
+    if (focus) tab.focus();
+    if (byUser) {
+      var id = tab.getAttribute('data-type');
+      chosen = id === 'other' ? null : id;
+      fb('trackCustom', 'ShopType', { content_name: id });
+      cl('shop_type_' + id);
+      safe(function () { if (window.clarity) clarity('set', 'shop_type', id); });
+    }
+  }
+  if (tabs.length) {
+    select(tabs[0], false, false);
+    tabs.forEach(function (t, i) {
+      t.addEventListener('click', function () { select(t, false, true); });
+      t.addEventListener('keydown', function (e) {
+        var rtl = document.documentElement.dir === 'rtl';
+        var k = e.key, n = null;
+        if (k === 'ArrowRight') n = rtl ? i - 1 : i + 1;
+        else if (k === 'ArrowLeft') n = rtl ? i + 1 : i - 1;
+        else if (k === 'Home') n = 0;
+        else if (k === 'End') n = tabs.length - 1;
+        if (n === null) return;
+        e.preventDefault();
+        n = (n + tabs.length) % tabs.length;
+        select(tabs[n], true, true);
+      });
+    });
+  }
 
   // تكبير اللقطات
   var lb = document.getElementById('lb');
@@ -525,8 +461,8 @@ dialog#lb::backdrop{background:rgba(9,40,35,.84)}
         cl('saw_' + id);
         io.unobserve(en.target);
       });
-    }, { threshold: 0.4 });
-    ['screens', 'features', 'video', 'faq', 'contact'].forEach(function (id) {
+    }, { threshold: 0.3 });
+    ['for', 'screens', 'features', 'video', 'faq', 'contact'].forEach(function (id) {
       var el = document.getElementById(id);
       if (el) io.observe(el);
     });
