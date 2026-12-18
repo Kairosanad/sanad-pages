@@ -160,6 +160,8 @@ dialog#lb{border:0;padding:0;background:transparent;max-width:96vw;max-height:94
 dialog#lb::backdrop{background:rgba(9,40,35,.84)}
 .lb-scroll{overflow:auto;max-width:96vw;max-height:92vh;border-radius:10px;background:var(--cream)}
 #lb-img{display:block;width:min(1600px,max(96vw,1000px));height:auto}
+#lb.narrow #lb-img{width:min(96vw,420px)}
+.frame picture{display:block}
 .lb-close{position:absolute;top:10px;right:22px;width:42px;height:42px;border-radius:50%;border:0;background:var(--burg);color:#fff;font-size:1.6rem;line-height:1;cursor:pointer}
 .lb-close:hover{background:var(--burg-2)}
 
@@ -205,6 +207,9 @@ code{background:rgba(9,69,61,.08);padding:1px 6px;border-radius:4px;font-size:.8
   .nav a.hide-md{display:none}
 }
 @media(max-width:820px){
+  .hero-frame{max-width:300px;margin:0 auto;border-radius:28px;border-width:6px;border-color:var(--green)}
+  .hero-frame .chrome{display:none}
+  .hero-art .badge{position:static;transform:none;width:fit-content;margin:14px auto 0}
   .hero{grid-template-columns:1fr;gap:36px;padding-top:32px}
   .hero h1{font-size:2rem}
   .panel{padding:22px 20px}.pbody{grid-template-columns:1fr;gap:18px}
