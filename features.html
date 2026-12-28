@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title data-ar="كل مميزات سند: كاشير، تقسيط، جملة، مخزن وفروع" data-en="Sanad features: point of sale, instalments, wholesale, warehouse and branches">كل مميزات سند (Sanad-POS) | All Sanad features</title>
+<meta name="description"
+      content="كل مميزات سند في صفحة واحدة: البيع، التقسيط، الجملة، المخزون، المخزن والفروع، الموردين، التقارير والأمان. Every Sanad-POS feature on one page."
+      data-ar="كل مميزات سند في صفحة واحدة: البيع، التقسيط، الجملة، المخزون، المخزن والفروع، الموردين، الدرج، التقارير والأمان."
+      data-en="Every Sanad-POS feature on one page: selling, instalments, wholesale, stock, warehouse and branches, suppliers, drawer, reports and security.">
+<meta name="theme-color" content="#09453D">
+<meta property="og:type" content="website">
+<meta property="og:title" content="كل مميزات سند">
+<meta property="og:description" content="نظام كاشير وإدارة لمحلك، بفرع واحد أو عدة فروع. Point of sale, inventory and reports for retail shops.">
+<meta property="og:image" content="https://sanad-pos.com/brand/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://sanad-pos.com/features.html">
+<meta property="og:locale" content="ar_EG">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://sanad-pos.com/features.html">
+<link rel="icon" href="brand/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="brand/icon-192.png" sizes="192x192" type="image/png">
+<link rel="apple-touch-icon" href="brand/apple-touch-icon.png">
+<link rel="preload" href="fonts/ibm-plex-sans-arabic-arabic-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/el-messiri-arabic-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="site.css">
+<script>
+(function () {
+  var d = document.documentElement;
+  var KEY = 'sanad_site_lang';
+  function pick() {
+    var l = 'ar';
+    try {
+      var q = new URLSearchParams(location.search).get('lang');
+      var s = localStorage.getItem(KEY);
+      if (q === 'ar' || q === 'en') l = q;
+      else if (s === 'ar' || s === 'en') l = s;
+      else {
+        var n = (navigator.language || 'ar').toLowerCase();
+        l = n.indexOf('en') === 0 ? 'en' : 'ar';
+      }
+    } catch (e) {}
+    return l;
+  }
+  function apply(l) {
+    d.setAttribute('lang', l);
+    d.setAttribute('dir', l === 'ar' ? 'rtl' : 'ltr');
+    d.setAttribute('data-lang', l);
+    var t = document.querySelector('title');
+    if (t && t.getAttribute('data-' + l)) document.title = t.getAttribute('data-' + l);
+    var m = document.querySelector('meta[name="description"]');
+    if (m && m.getAttribute('data-' + l)) m.setAttribute('content', m.getAttribute('data-' + l));
+    var b = document.getElementById('lang-btn');
+    if (b) {
+      b.textContent = l === 'ar' ? 'English' : 'العربية';
+      b.setAttribute('lang', l === 'ar' ? 'en' : 'ar');
+      b.setAttribute('aria-label', l === 'ar' ? 'Switch to English' : 'التبديل إلى العربية');
+    }
+  }
+  var cur = pick();
+  apply(cur);
+  document.addEventListener('DOMContentLoaded', function () {
+    apply(cur);
+    var b = document.getElementById('lang-btn');
+    if (b) b.addEventListener('click', function () {
+      cur = cur === 'ar' ? 'en' : 'ar';
+      try { localStorage.setItem(KEY, cur); } catch (e) {}
+      apply(cur);
+      try { if (window.clarity) clarity('set', 'lang', cur); } catch (e) {}
+    });
+  });
+})();
+</script>
+<noscript><style>html[data-lang] .ar,html[data-lang] .en{display:revert!important}#lang-btn{display:none}</style></noscript>
+
+<!-- ============ Analytics: Meta Pixel + Microsoft Clarity ============
+     استبدل القيمتين اللي تحت بس. لو سيبتهم PIXEL_ID_HERE / CLARITY_ID_HERE
+     التتبّع بيتقفل لوحده والصفحة تشتغل عادي. -->
+<script>
+(function () {
+  var PIXEL_ID = '1503596498388281';
+  var CLARITY_ID = 'zkwvy2uwwy';
+
+  if (PIXEL_ID.indexOf('_HERE') === -1) {
+    !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', PIXEL_ID);
+    fbq('track', 'PageView');
+  }
+
+  if (CLARITY_ID.indexOf('_HERE') === -1) {
+    (function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src='https://www.clarity.ms/tag/'+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,'clarity','script',CLARITY_ID);
+  }
+})();
+</script>
+</head>
+<body class="page-home">
+<a class="skip" href="#main"><span class="ar">تخطي إلى المحتوى</span><span class="en">Skip to content</span></a>
+
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="index.html" aria-label="Sanad-POS">
+      <img class="mark" src="brand/logo-mark.png" alt="" width="32" height="34">
+      <img class="word ar" src="brand/logo-ar.png" alt="سند" width="60" height="26">
+      <img class="word en" src="brand/logo-en.png" alt="Sanad" width="79" height="26">
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a class="hide-sm" href="index.html"><span class="ar" lang="ar">الرئيسية</span><span class="en" lang="en">Home</span></a>
+      <a class="hide-sm" href="index.html#for"><span class="ar" lang="ar">لمحلك</span><span class="en" lang="en">Your shop</span></a>
+      <a href="features.html" aria-current="page"><span class="ar" lang="ar">كل المميزات</span><span class="en" lang="en">All features</span></a>
+      <a class="hide-sm hide-md" href="index.html#faq"><span class="ar" lang="ar">أسئلة</span><span class="en" lang="en">FAQ</span></a>
+      <a class="btn primary hide-sm" href="https://wa.me/201119638778" data-wa data-place="features_header" target="_blank" rel="noopener"><span class="ar" lang="ar">كلمنا على واتساب</span><span class="en" lang="en">WhatsApp us</span></a>
+      <button id="lang-btn" class="lang-btn" type="button" aria-label="Switch to English">English</button>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<div class="wrap">
+  <div class="fhead">
+    <h1><span class="ar" lang="ar">كل مميزات سند في صفحة واحدة</span><span class="en" lang="en">Every Sanad feature on one page</span></h1>
+    <p class="lead ar" lang="ar">كل اللي تحت موجود وشغال في السيستم دلوقتي. اختار الجزء اللي يهمك، أو اقراها من أولها لآخرها.</p>
+    <p class="lead en" lang="en">Everything below is in the system and working today. Jump to the part you care about, or read it from top to bottom.</p>
+    <nav aria-label="أقسام المميزات / Feature sections"><ul class="jump"><li><a href="#sell"><span class="ar" lang="ar">البيع والكاشير</span><span class="en" lang="en">Selling at the till</span></a></li><li><a href="#offline"><span class="ar" lang="ar">النت والأجهزة</span><span class="en" lang="en">Internet and devices</span></a></li><li><a href="#credit"><span class="ar" lang="ar">التقسيط والبيع الآجل</span><span class="en" lang="en">Instalments and credit</span></a></li><li><a href="#wholesale"><span class="ar" lang="ar">الجملة وأسعار العملاء</span><span class="en" lang="en">Wholesale and customer prices</span></a></li><li><a href="#returns"><span class="ar" lang="ar">المرتجعات والاستبدال</span><span class="en" lang="en">Returns and exchanges</span></a></li><li><a href="#stock"><span class="ar" lang="ar">المنتجات والمخزون</span><span class="en" lang="en">Products and stock</span></a></li><li><a href="#branches"><span class="ar" lang="ar">الفروع والمخزن</span><span class="en" lang="en">Branches and warehouse</span></a></li><li><a href="#suppliers"><span class="ar" lang="ar">الموردين</span><span class="en" lang="en">Suppliers</span></a></li><li><a href="#money"><span class="ar" lang="ar">الدرج والمصروفات</span><span class="en" lang="en">Drawer and expenses</span></a></li><li><a href="#offers"><span class="ar" lang="ar">العروض والخصومات</span><span class="en" lang="en">Offers and discounts</span></a></li><li><a href="#customers"><span class="ar" lang="ar">العملاء</span><span class="en" lang="en">Customers</span></a></li><li><a href="#team"><span class="ar" lang="ar">الفريق والصلاحيات</span><span class="en" lang="en">Team and permissions</span></a></li><li><a href="#reports"><span class="ar" lang="ar">التقارير</span><span class="en" lang="en">Reports</span></a></li><li><a href="#receipts"><span class="ar" lang="ar">الإيصالات والطباعة</span><span class="en" lang="en">Receipts and printing</span></a></li><li><a href="#security"><span class="ar" lang="ar">الأمان والنسخ الاحتياطي</span><span class="en" lang="en">Security and backups</span></a></li></ul></nav>
+  </div>
+
+  <section class="fsec" id="sell" aria-labelledby="sell-h">
+    <h2 id="sell-h"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 2.5h12v19l-3-2-3 2-3-2-3 2z"/><path d="M9 7.5h6M9 11h6M9 14.5h4"/></svg></span><span class="ar" lang="ar">البيع والكاشير</span><span class="en" lang="en">Selling at the till</span></h2>
+    <dl class="flist ar" lang="ar"><div><dt>بيع بالباركود</dt><dd>امسح الباركود أو دوّر بالاسم، والصنف ينزل في الفاتورة على طول.</dd></div><div><dt>اختصارات كيبورد</dt><dd>الكاشير يخلّص الفاتورة من غير ما يسيب الكيبورد.</dd></div><div><dt>تعليق الفاتورة</dt><dd>الزبون نسي حاجة؟ علّق فاتورته وخدّم اللي بعده، وارجع لها بعدين.</dd></div><div><dt>كل طرق الدفع</dt><dd>كاش، فيزا، إنستاباي، فودافون كاش، أو جزء كاش وجزء فيزا، والباقي بيتحسب لوحده.</dd></div><div><dt>عنصر مخصص</dt><dd>صيانة أو توصيل أو أي حاجة مش متسجلة: اكتب اسمها وسعرها وتنزل في الفاتورة.</dd></div><div><dt>أصناف خدمات</dt><dd>خدمات ليها سعر ثابت ومالهاش مخزون، زي التركيب والتصليح.</dd></div><div><dt>بيع أونلاين</dt><dd>أوردر جه واتساب أو تليفون بيتسجل لوحده، ومابيدخلش في كاش الدرج.</dd></div><div><dt>ملاحظة على الفاتورة</dt><dd>سيريال أو ضمان أو أي ملاحظة، وتتطبع على الإيصال.</dd></div><div><dt>الصنف في فرع تاني</dt><dd>لو خلص عندك، تعرف متوفر في أنهي فرع والكمية كام.</dd></div></dl>
+    <dl class="flist en" lang="en"><div><dt>Barcode selling</dt><dd>Scan a barcode or search by name, and the item goes straight onto the invoice.</dd></div><div><dt>Keyboard shortcuts</dt><dd>A cashier can finish an invoice without leaving the keyboard.</dd></div><div><dt>Hold an invoice</dt><dd>Customer forgot something? Put the invoice on hold, serve the next person, and come back to it.</dd></div><div><dt>Every payment method</dt><dd>Cash, card, InstaPay, Vodafone Cash, or part cash and part card, with change worked out for you.</dd></div><div><dt>Custom lines</dt><dd>Repairs, delivery or anything not in your catalogue: type a name and price and it goes on the invoice.</dd></div><div><dt>Service items</dt><dd>Services with a set price and no stock, such as fitting and repairs.</dd></div><div><dt>Online orders</dt><dd>Orders by WhatsApp or phone are recorded separately and stay out of the drawer cash.</dd></div><div><dt>Invoice notes</dt><dd>A serial number, warranty or any note, printed on the receipt.</dd></div><div><dt>Stock at other branches</dt><dd>If you have run out, see which branch has it and how many.</dd></div></dl>
+  </section>
+  <section class="fsec" id="offline" aria-labelledby="offline-h">
+    <h2 id="offline-h"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="2" y="4.5" width="14" height="10" rx="1.5"/><path d="M6 18.5h6M9 14.5v4"/><rect x="17.5" y="8" width="4.5" height="11" rx="1"/></svg></span><span class="ar" lang="ar">النت والأجهزة</span><span class="en" lang="en">Internet and devices</span></h2>
+    <dl class="flist ar" lang="ar"><div><dt>البيع بيكمّل لو النت قطع</dt><dd>البيع بالباركود شغال طول ما الصفحة مفتوحة، والفواتير بتترفع لوحدها لما النت يرجع. التقسيط والمرتجعات محتاجين نت.</dd></div><div><dt>مراجعة فواتير الأوفلاين</dt><dd>أي فاتورة فيها مشكلة، زي صنف رصيده خلص، بتستنى موافقة المدير.</dd></div><div><dt>على أي جهاز</dt><dd>كمبيوتر أو تابلت أو موبايل من المتصفح، ومفيش برنامج تنزّله.</dd></div><div><dt>عربي وإنجليزي</dt><dd>كل موظف يختار لغة شاشته، ولغة الإيصال بتتحدد لوحدها.</dd></div></dl>
+    <dl class="flist en" lang="en"><div><dt>Selling carries on offline</dt><dd>Barcode selling works as long as the page stays open, and invoices upload when the connection returns. Instalments and returns need a connection.</dd></div><div><dt>Offline invoice review</dt><dd>Any invoice with a problem, such as an item that ran out, waits for the manager to approve it.</dd></div><div><dt>On any device</dt><dd>Computer, tablet or phone, in the browser, with nothing to install.</dd></div><div><dt>Arabic and English</dt><dd>Each person picks their own screen language, and the receipt language is set separately.</dd></div></dl>
+  </section>
+  <section class="fsec" id="credit" aria-labelledby="credit-h">
+    <h2 id="credit-h"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="4.5" width="18" height="16" rx="2.5"/><path d="M3 9.5h18M8 2.5v4M16 2.5v4M8.5 15l2.2 2.2 4.8-4.8"/></svg></span><span class="ar" lang="ar">التقسيط والبيع الآجل</span><span class="en" lang="en">Instalments and credit</span></h2>
+    <dl class="flist ar" lang="ar"><div><dt>بيع بالتقسيط</dt><dd>مقدم وعدد دفعات، والسيستم يقترح المواعيد والمبالغ وتقدر تعدّلها.</dd></div><div><dt>سعر كاش وسعر تقسيط</dt><dd>اكتب الزيادة نسبة أو مبلغ، والاتنين بيبانوا للزبون على الإيصال.</dd></div><div><dt>إيصال بالمواعيد والتوقيع</dt><dd>عليه المقدم وكل ميعاد ومبلغه، ومكان لتوقيع الطرفين.</dd></div><div><dt>تنبيه بالمستحق والمتأخر</dt><dd>شريط فوق الشاشة بأسماء اللي ميعادهم النهارده واللي اتأخروا.</dd></div><div><dt>تحصيل الدفعات</dt><dd>الزيادة بتنزل من القسط اللي بعده، والناقص يفضل على ميعاده، وإيصال لكل دفعة.</dd></div><div><dt>حد أقصى للدين</dt><dd>تحدد أقصى دين لكل عميل، ولو عدّاه الكاشير يحتاج PIN المدير.</dd></div><div><dt>تأجيل وخصم سداد مبكر</dt><dd>تأجل قسط بسبب مكتوب، أو تدّي خصم للي يسدد الباقي كله.</dd></div><div><dt>ضامن</dt><dd>تسجّل اسم الضامن وموبايله مع الفاتورة لو محتاج.</dd></div><div><dt>انت اللي بتفتحه</dt><dd>مقفول لحد ما تفتحه، وتحدد لكل فرع مين يبيع بالتقسيط.</dd></div></dl>
+    <dl class="flist en" lang="en"><div><dt>Instalment sales</dt><dd>A deposit and a number of payments; the system suggests dates and amounts and you can change them.</dd></div><div><dt>Cash and instalment price</dt><dd>Enter the increase as a percentage or an amount; the customer sees both prices on the receipt.</dd></div><div><dt>Receipt with schedule and signatures</dt><dd>It shows the deposit, every due date and amount, and space for both signatures.</dd></div><div><dt>Due and overdue reminders</dt><dd>A bar at the top lists who is due today and who is late.</dd></div><div><dt>Collecting payments</dt><dd>Overpayments go to the next instalment, shortfalls stay due, and every payment gets a receipt.</dd></div><div><dt>Debt limit</dt><dd>Set the most a customer can owe; beyond that the cashier needs the manager's PIN.</dd></div><div><dt>Postponing and early payment</dt><dd>Postpone an instalment with a written reason, or give a discount for paying off the rest.</dd></div><div><dt>Guarantor</dt><dd>Record a guarantor's name and phone with the invoice if you need one.</dd></div><div><dt>You switch it on</dt><dd>It stays off until you enable it, and you choose who may use it at each branch.</dd></div></dl>
+  </section>
+  <section class="fsec" id="wholesale" aria-labelledby="wholesale-h">
+    <h2 id="wholesale-h"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 13.5h7.5V21H3zM13.5 13.5H21V21h-7.5zM8.2 4h7.6v7H8.2z"/></svg></span><span class="ar" lang="ar">الجملة وأسعار العملاء</span><span class="en" lang="en">Wholesale and customer prices</span></h2>
+    <dl class="flist ar" lang="ar"><div><dt>أكتر من سعر حسب الكمية</dt><dd>دستة وكرتونة أو أي كمية، والسعر بينزل لوحده أول ما الكمية توصل.</dd></div><div><dt>الزيادة بسعر القطعة</dt><dd>15 قطعة بتتحسب دستة بسعر الجملة و3 بسعر القطعة.</dd></div><div><dt>باركود للدستة</dt><dd>مسحة واحدة تنزّل الدستة أو الكرتونة كلها.</dd></div><div><dt>ميكس مقاسات وألوان</dt><dd>الدستة تتجمع من مقاسات وألوان مختلفة لنفس المنتج، لو سمحت بكده.</dd></div><div><dt>سعر خاص لكل عميل</dt><dd>بينزل لوحده أول ما الكاشير يكتب موبايل العميل.</dd></div></dl>
+    <dl class="flist en" lang="en"><div><dt>Prices by quantity</dt><dd>Dozen, carton or any quantity; the price drops as soon as it is reached.</dd></div><div><dt>Extras at the piece price</dt><dd>15 pieces are priced as one dozen at wholesale plus 3 at the piece price.</dd></div><div><dt>A barcode for the dozen</dt><dd>One scan adds the whole dozen or carton.</dd></div><div><dt>Mixed sizes and colours</dt><dd>A dozen can mix sizes and colours of the same product, if you allow it.</dd></div><div><dt>A price for each customer</dt><dd>It applies as soon as the cashier types the customer's phone number.</dd></div></dl>
+  </section>
+  <section class="fsec" id="returns" aria-labelledby="returns-h">
+    <h2 id="returns-h"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 9h11a5 5 0 0 1 0 10H8"/><path d="M8 4.5 3.5 9 8 13.5"/></svg></span><span class="ar" lang="ar">المرتجعات والاستبدال</span><span class="en" lang="en">Returns and exchanges</span></h2>
+    <dl class="flist ar" lang="ar"><div><dt>بباركود الفاتورة</dt><dd>امسح الباركود اللي آخر الإيصال، أو دوّر برقم الفاتورة أو موبايل العميل.</dd></div><div><dt>العميل ياخد اللي دفعه بالظبط</dt><dd>بعد كل العروض والخصومات، محسوبة لوحدها.</dd></div><div><dt>استبدال في خطوة واحدة</dt><dd>القديم يرجع والجديد يخرج، والسيستم يقول مين يدفع الفرق.</dd></div><div><dt>في أي فرع</dt><dd>تفتحه لو عايز: الزبون يشتري من فرع ويرجّع في فرع تاني، وكل فرع حساباته مظبوطة.</dd></div><div><dt>سليم أو تالف</dt><dd>السليم يرجع المخزون، والتالف يتسجل خسارة.</dd></div><div><dt>PIN للمرتجع</dt><dd>تختار المرتجع يحتاج PIN المدير ولا لأ، وتحدد مدة الاسترجاع.</dd></div></dl>
+    <dl class="flist en" lang="en"><div><dt>By receipt barcode</dt><dd>Scan the barcode at the end of the receipt, or search by invoice number or phone.</dd></div><div><dt>Exactly what was paid</dt><dd>Refunds are worked out after every offer and discount.</dd></div><div><dt>One-step exchanges</dt><dd>The old item comes back, the new one goes out, and the system says who pays the difference.</dd></div><div><dt>At any branch</dt><dd>Switch it on if you like: a customer can buy at one branch and return at another, and each branch's accounts stay right.</dd></div><div><dt>Good or damaged</dt><dd>Good items go back to stock; damaged ones are recorded as a loss.</dd></div><div><dt>PIN for returns</dt><dd>Choose whether returns need the manager's PIN, and set the return period.</dd></div></dl>
+  </section>
+  <section class="fsec" id="stock" aria-labelledby="stock-h">
+    <h2 id="stock-h"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m3 7.5 9-4.5 9 4.5v9L12 21l-9-4.5z"/><path d="m3 7.5 9 4.5 9-4.5M12 12v9"/></svg></span><span class="ar" lang="ar">المنتجات والمخزون</span><span class="en" lang="en">Products and stock</span></h2>
+    <dl class="flist ar" lang="ar"><div><dt>مقاسات وألوان</dt><dd>اكتب المقاسات والألوان مرة، وكل الأصناف تتعمل بباركود ورصيد لكل واحد.</dd></div><div><dt>استيراد من Excel</dt><dd>ارفع أصنافك من ملف Excel أو CSV، واللي فيه غلط يظهر لك بسببه.</dd></div><div><dt>تعديل أسعار بالجملة</dt><dd>زوّد أو نزّل أسعار مجموعة أصناف مرة واحدة، بمعاينة قبل الحفظ.</dd></div><div><dt>جرد بالباركود</dt><dd>عدّ المحل كله أو قسم منه، من أكتر من جهاز، والبيع شغال.</dd></div><div><dt>الفروق قبل الاعتماد</dt><dd>تشوف العجز والزيادة بالكمية والتكلفة، والرصيد مايتغيرش غير لما تقفّل الجرد.</dd></div><div><dt>قائمة الطلبية</dt><dd>الأصناف اللي وصلت للحد اللي حددته، متجمعة لكل مورد وتنزل Excel.</dd></div><div><dt>ليبل باركود</dt><dd>اطبع ليبلات للأصناف اللي مالهاش باركود، أو بعد كل استلام.</dd></div><div><dt>متوسط التكلفة</dt><dd>بيتحسب لوحده مع كل استلام، فصافي الربح يطلع مظبوط.</dd></div></dl>
+    <dl class="flist en" lang="en"><div><dt>Sizes and colours</dt><dd>Enter sizes and colours once, and every variant is created with its own barcode and stock.</dd></div><div><dt>Import from Excel</dt><dd>Upload items from an Excel or CSV file; any rejected row comes with the reason.</dd></div><div><dt>Bulk price changes</dt><dd>Raise or lower prices for many items at once, with a preview before saving.</dd></div><div><dt>Stock count by barcode</dt><dd>Count the whole shop or one category, from several devices, while selling continues.</dd></div><div><dt>Differences before you approve</dt><dd>See shortages and surpluses by quantity and cost; stock changes only when you close the count.</dd></div><div><dt>Reorder list</dt><dd>Items that reached the level you set, grouped by supplier and exportable to Excel.</dd></div><div><dt>Barcode labels</dt><dd>Print labels for items without a barcode, or after each delivery.</dd></div><div><dt>Average cost</dt><dd>Updated with every delivery, so net profit stays accurate.</dd></div></dl>
+  </section>
+  <section class="fsec" id="branches" aria-labelledby="branches-h">
+    <h2 id="branches-h"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 21V9l9-5.5L21 9v12"/><path d="M7 21v-8h10v8M7 17h10"/></svg></span><span class="ar" lang="ar">الفروع والمخزن</span><span class="en" lang="en">Branches and warehouse</span></h2>
+    <dl class="flist ar" lang="ar"><div><dt>فروع متعددة</dt><dd>كل فرع بمنتجاته ومخزونه وفواتيره، وانت بتشوفهم كلهم من حساب واحد.</dd></div><div><dt>مخزن</dt><dd>بيستلم من الموردين ويوزّع على الفروع، وليه رصيده وجرده. بيتضاف حسب اشتراكك.</dd></div><div><dt>البيع من المخزن</dt><dd>تفتحه لو عايز، بالقطعة أو بسعر الكمية.</dd></div><div><dt>نقل البضاعة</dt><dd>من أي فرع أو مخزن لأي مكان تاني، بإذن نقل مطبوع.</dd></div><div><dt>استلام اللي وصل فعلًا</dt><dd>الفرع بيعدّ، ولو فيه ناقص يفضل معلّق لحد ما يتاخد فيه قرار.</dd></div><div><dt>طلب بضاعة</dt><dd>الفرع يطلب اللي ناقصه، والمخزن أو الفرع التاني يجهّزه ويبعته.</dd></div></dl>
+    <dl class="flist en" lang="en"><div><dt>Multiple branches</dt><dd>Each branch has its own products, stock and invoices, and you see them all from one account.</dd></div><div><dt>Warehouse</dt><dd>Receives from suppliers and supplies the branches, with its own stock and counts. Added according to your subscription.</dd></div><div><dt>Selling from the warehouse</dt><dd>Switch it on if you want, by the piece or at a quantity price.</dd></div><div><dt>Stock transfers</dt><dd>From any branch or warehouse to any other, with a printed transfer note.</dd></div><div><dt>Receive what actually arrived</dt><dd>The branch counts the goods, and anything missing stays open until someone decides on it.</dd></div><div><dt>Stock requests</dt><dd>A branch asks for what it needs, and the warehouse or another branch prepares and sends it.</dd></div></dl>
+  </section>
+  <section class="fsec" id="suppliers" aria-labelledby="suppliers-h">
+    <h2 id="suppliers-h"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M2.5 6h11v10h-11zM13.5 9.5h4l4 3.5v3h-8z"/><circle cx="7" cy="18" r="1.8"/><circle cx="17" cy="18" r="1.8"/></svg></span><span class="ar" lang="ar">الموردين</span><span class="en" lang="en">Suppliers</span></h2>
+    <dl class="flist ar" lang="ar"><div><dt>استلام البضاعة</dt><dd>المخزون يزيد، والمدفوع والباقي يتسجلوا على حساب المورد.</dd></div><div><dt>حساب كل مورد</dt><dd>عليك كام، وأقرب ميعاد استحقاق، وكشف بكل استلام ودفعة.</dd></div><div><dt>مرتجع للمورد</dt><dd>البضاعة تخرج من المخزون وقيمتها تنزل من حسابه.</dd></div><div><dt>من الدرج أو من برّه</dt><dd>تحدد كل دفعة خرجت منين، فكاش الدرج يفضل مظبوط.</dd></div></dl>
+    <dl class="flist en" lang="en"><div><dt>Receiving goods</dt><dd>Stock goes up, and what you paid and still owe is recorded on the supplier's account.</dd></div><div><dt>Supplier accounts</dt><dd>What you owe, the next due date, and a statement of every delivery and payment.</dd></div><div><dt>Returns to suppliers</dt><dd>Goods leave your stock and their value comes off what you owe.</dd></div><div><dt>From the drawer or outside</dt><dd>Mark where each payment came from, so the drawer cash stays right.</dd></div></dl>
+  </section>
+  <section class="fsec" id="money" aria-labelledby="money-h">
+    <h2 id="money-h"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="11" width="18" height="9" rx="2"/><path d="M6.5 11V4.5h11V11M10 15.5h4"/></svg></span><span class="ar" lang="ar">الدرج والمصروفات</span><span class="en" lang="en">Drawer and expenses</span></h2>
+    <dl class="flist ar" lang="ar"><div><dt>تقفيل الدرج</dt><dd>الكاشير يعدّ من غير ما يشوف المفروض، وانت تشوف العجز أو الزيادة.</dd></div><div><dt>مع كل وردية</dt><dd>تقفل كذا مرة في اليوم، وتحدد هتسيب كام للي بعدها.</dd></div><div><dt>الكاش المتوقع</dt><dd>تعرف الدرج المفروض يكون فيه كام، والرقم جاي منين.</dd></div><div><dt>المصروفات</dt><dd>إيجار ومرتبات وسلف وفواتير، كل مصروف ببنده.</dd></div><div><dt>الواردات</dt><dd>أي فلوس دخلت من غير بيع بتتسجل وتبان في الحساب.</dd></div><div><dt>يوم الشغل بتاعك</dt><dd>لو بتقفل بعد نص الليل، تحدد اليوم بينتهي الساعة كام.</dd></div></dl>
+    <dl class="flist en" lang="en"><div><dt>Drawer closing</dt><dd>The cashier counts without seeing the expected amount, and you see any shortage or surplus.</dd></div><div><dt>At every shift</dt><dd>Close several times a day, and choose how much to leave for the next shift.</dd></div><div><dt>Expected cash</dt><dd>See how much the drawer should hold and exactly where the number comes from.</dd></div><div><dt>Expenses</dt><dd>Rent, salaries, advances and bills, each under its own category.</dd></div><div><dt>Other income</dt><dd>Money that came in without a sale is recorded and shows in the accounts.</dd></div><div><dt>Your business day</dt><dd>If you close after midnight, you set when the day ends.</dd></div></dl>
+  </section>
+  <section class="fsec" id="offers" aria-labelledby="offers-h">
+    <h2 id="offers-h"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3.5 12.5V4h8.5l8.5 8.5-8 8z"/><circle cx="8" cy="8.5" r="1.3"/></svg></span><span class="ar" lang="ar">العروض والخصومات</span><span class="en" lang="en">Offers and discounts</span></h2>
+    <dl class="flist ar" lang="ar"><div><dt>حملات خصم</dt><dd>نسبة أو مبلغ، على المحل كله أو قسم أو صنف، ببداية ونهاية.</dd></div><div><dt>اشتري X وخد Y</dt><dd>القطعة المجانية أو المخفضة بتتحسب لوحدها في الفاتورة.</dd></div><div><dt>حد لخصم الكاشير</dt><dd>لحد 10%، وأكتر من كده محتاج PIN المدير أو المالك.</dd></div><div><dt>أداء كل عرض</dt><dd>اتطبق كام مرة، وكلّفك خصم قد إيه.</dd></div></dl>
+    <dl class="flist en" lang="en"><div><dt>Discount campaigns</dt><dd>A percentage or an amount, on the whole shop, a category or an item, with start and end dates.</dd></div><div><dt>Buy X, get Y</dt><dd>The free or discounted item is worked out on the invoice automatically.</dd></div><div><dt>Cashier discount limit</dt><dd>Up to 10%; anything more needs the manager's or owner's PIN.</dd></div><div><dt>Offer performance</dt><dd>How many times each offer applied and how much discount it gave.</dd></div></dl>
+  </section>
+  <section class="fsec" id="customers" aria-labelledby="customers-h">
+    <h2 id="customers-h"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="8" r="3.8"/><path d="M4.5 20.5a7.5 7.5 0 0 1 15 0"/></svg></span><span class="ar" lang="ar">العملاء</span><span class="en" lang="en">Customers</span></h2>
+    <dl class="flist ar" lang="ar"><div><dt>دليل العملاء</dt><dd>زار كام مرة، واشترى بكام، وآخر زيارة إمتى.</dd></div><div><dt>كشف حساب</dt><dd>كل فاتورة ودفعة ومرتجع والباقي عليه، تطبعه أو تنزّله Excel.</dd></div><div><dt>الاسم من الموبايل</dt><dd>العميل القديم اسمه يظهر لوحده أول ما الموبايل يتكتب.</dd></div></dl>
+    <dl class="flist en" lang="en"><div><dt>Customer directory</dt><dd>How many visits, how much they spent, and when they last came.</dd></div><div><dt>Customer statement</dt><dd>Every invoice, payment and return with the balance, to print or export to Excel.</dd></div><div><dt>Name from phone</dt><dd>A returning customer's name appears as soon as the phone number is typed.</dd></div></dl>
+  </section>
+  <section class="fsec" id="team" aria-labelledby="team-h">
+    <h2 id="team-h"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M16 4.5a3.5 3.5 0 0 1 0 7M18 14a6 6 0 0 1 3.5 6"/></svg></span><span class="ar" lang="ar">الفريق والصلاحيات</span><span class="en" lang="en">Team and permissions</span></h2>
+    <dl class="flist ar" lang="ar"><div><dt>حساب لكل موظف</dt><dd>مالك، ومدير فرع، وكاشير، وكل واحد بيحدد الباسورد بتاعه بنفسه.</dd></div><div><dt>الكاشير مبيشوفش الربح</dt><dd>لا التكلفة ولا الربح ولا التقارير، بيشوف شاشات شغله بس.</dd></div><div><dt>صلاحيات المدير</dt><dd>تختار كل مدير فرع يشوف أنهي تقارير.</dd></div><div><dt>بياعين وعمولات</dt><dd>تعرف كل بياع باع بكام وعمولته، والمرتجع بيتخصم منها.</dd></div><div><dt>سجل النشاط</dt><dd>مين باع ومين رجّع ومين غيّر سعر، بالاسم والوقت.</dd></div></dl>
+    <dl class="flist en" lang="en"><div><dt>An account for everyone</dt><dd>Owner, branch manager and cashier, each choosing their own password.</dd></div><div><dt>Cashiers never see profit</dt><dd>No cost, profit or reports; only the screens they work on.</dd></div><div><dt>Manager permissions</dt><dd>Choose which reports each branch manager can see.</dd></div><div><dt>Salespeople and commissions</dt><dd>See what each salesperson sold and earned; returns are taken off.</dd></div><div><dt>Activity log</dt><dd>Who sold, who refunded and who changed a price, with name and time.</dd></div></dl>
+  </section>
+  <section class="fsec" id="reports" aria-labelledby="reports-h">
+    <h2 id="reports-h"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 20V11M10 20V5M16 20v-7M21 20H3"/></svg></span><span class="ar" lang="ar">التقارير</span><span class="en" lang="en">Reports</span></h2>
+    <dl class="flist ar" lang="ar"><div><dt>لوحة القيادة</dt><dd>المبيعات وصافي الربح والخصومات والمرتجعات، يوم بيوم.</dd></div><div><dt>تقرير الحسابات</dt><dd>كل حركة فلوس دخلت أو خرجت، والكاش المتوقع.</dd></div><div><dt>التقرير المجمّع</dt><dd>كل الفروع في شاشة واحدة، ومقارنة بينهم.</dd></div><div><dt>حركة المخزون</dt><dd>الأكتر مبيعًا، والراكد، ورحلة كل صنف من ما دخل لحد ما خرج.</dd></div><div><dt>أداء الكاشيرز والبياعين</dt><dd>مبيعات كل واحد ومرتجعاته وخصوماته.</dd></div><div><dt>أسباب المرتجعات</dt><dd>أكتر حاجة بترجع وليه.</dd></div><div><dt>على الإيميل وExcel</dt><dd>تقرير اليوم يوصلك لوحده، وأي تقرير ينزل Excel.</dd></div></dl>
+    <dl class="flist en" lang="en"><div><dt>Dashboard</dt><dd>Sales, net profit, discounts and returns, day by day.</dd></div><div><dt>Accounts report</dt><dd>Every movement of money in or out, and the expected cash.</dd></div><div><dt>Consolidated report</dt><dd>All branches on one screen, side by side.</dd></div><div><dt>Stock movement</dt><dd>Best sellers, slow movers, and each item's journey in and out.</dd></div><div><dt>Cashier and sales performance</dt><dd>Each person's sales, returns and discounts.</dd></div><div><dt>Return reasons</dt><dd>What comes back most, and why.</dd></div><div><dt>By email and Excel</dt><dd>The day's report arrives on its own, and reports export to Excel.</dd></div></dl>
+  </section>
+  <section class="fsec" id="receipts" aria-labelledby="receipts-h">
+    <h2 id="receipts-h"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 8.5V3h10v5.5M7 17H3.5V8.5h17V17H17"/><path d="M7 14h10v7H7z"/></svg></span><span class="ar" lang="ar">الإيصالات والطباعة</span><span class="en" lang="en">Receipts and printing</span></h2>
+    <dl class="flist ar" lang="ar"><div><dt>إيصال بشكل محلك</dt><dd>اللوجو والعنوان والتليفون وسياسة الاسترجاع، بمعاينة قبل الحفظ.</dd></div><div><dt>58 و80 ملي</dt><dd>من المتصفح أو USB أو بلوتوث. كلمنا قبل ما تشتري طابعة نتأكد إنها مناسبة.</dd></div><div><dt>QR لصفحاتك</dt><dd>لينكات فيسبوك وإنستجرام وواتساب على الإيصال.</dd></div><div><dt>إيصالات لكل حاجة</dt><dd>بيع، ومرتجع، واستبدال، وتقسيط، ودفعة.</dd></div></dl>
+    <dl class="flist en" lang="en"><div><dt>Receipts in your style</dt><dd>Your logo, address, phone and return policy, with a preview before saving.</dd></div><div><dt>58 and 80 mm</dt><dd>From the browser, USB or Bluetooth. Talk to us before buying a printer so we can check it suits you.</dd></div><div><dt>QR codes for your pages</dt><dd>Facebook, Instagram and WhatsApp links on the receipt.</dd></div><div><dt>A receipt for everything</dt><dd>Sale, return, exchange, instalment plan and payment.</dd></div></dl>
+  </section>
+  <section class="fsec" id="security" aria-labelledby="security-h">
+    <h2 id="security-h"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 20 6v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg></span><span class="ar" lang="ar">الأمان والنسخ الاحتياطي</span><span class="en" lang="en">Security and backups</span></h2>
+    <dl class="flist ar" lang="ar"><div><dt>نسخ احتياطي مشفّر</dt><dd>تنزّله بنفسك أو يوصلك تلقائي على الإيميل، بباسورد انت اللي بتحدده.</dd></div><div><dt>استرجاع البيانات</dt><dd>بكود على إيميلك، ومعاينة بالفروق قبل أي تغيير.</dd></div><div><dt>Google Sheets</dt><dd>تقاريرك في ملف على حسابك انت، بيتحدّث كل يوم. اختياري.</dd></div><div><dt>PIN وقفل المحاولات</dt><dd>العمليات الحساسة محتاجة PIN، والمحاولات الغلط بتقفل الدخول مؤقتًا.</dd></div><div><dt>حماية بيانات عملائك</dt><dd>سجل للحوادث الأمنية ومسؤول حماية بيانات، يساعدوك تلتزم بالقانون.</dd></div></dl>
+    <dl class="flist en" lang="en"><div><dt>Encrypted backups</dt><dd>Download one yourself or have it emailed automatically, with a password you set.</dd></div><div><dt>Restoring data</dt><dd>With a code sent to your email and a preview of the differences before anything changes.</dd></div><div><dt>Google Sheets</dt><dd>Your reports in a file on your own account, updated daily. Optional.</dd></div><div><dt>PIN and lockout</dt><dd>Sensitive actions need a PIN, and wrong attempts lock access for a while.</dd></div><div><dt>Protecting customer data</dt><dd>A security incident log and a data protection contact, to help you follow the law.</dd></div></dl>
+  </section>
+
+  <section class="section" id="contact" aria-labelledby="c-h">
+    <div class="band">
+      <div>
+        <h2 id="c-h"><span class="ar" lang="ar">جاهز تجرّب سند في محلك؟</span><span class="en" lang="en">Ready to try Sanad in your shop?</span></h2>
+        <p class="ar" lang="ar">ابعتلنا على واتساب، قولنا نوع محلك وعدد الفروع، ونوريك السيستم ونفعّل لك تجربة 14 يوم.</p>
+        <p class="en" lang="en">Message us on WhatsApp with your kind of shop and number of branches, and we will show you the system and set up a 14-day trial.</p>
+      </div>
+      <div class="cta">
+        <a class="btn light big" href="https://wa.me/201119638778" data-wa data-place="features_contact" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19z"/><path d="M9 10h6M9 13h4"/></svg><span class="ar" lang="ar">كلمنا على واتساب</span><span class="en" lang="en">WhatsApp us</span></a>
+      </div>
+      <div class="other">
+        <span><span class="ar" lang="ar">أو تواصل معانا:</span><span class="en" lang="en">Or reach us:</span></span>
+        <a href="mailto:contact@sanad-pos.com" data-track="EmailClick">contact@sanad-pos.com</a>
+        <a href="https://www.facebook.com/Sanadpos.eg" data-track="FacebookClick" target="_blank" rel="noopener">Facebook</a>
+        <a href="https://www.instagram.com/sanadpos.eg/" data-track="InstagramClick" target="_blank" rel="noopener">Instagram</a>
+      </div>
+    </div>
+  </section>
+</div>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Sanad-POS">
+      <img class="mark" src="brand/logo-mark.png" alt="" width="26" height="28">
+      <img class="word ar" src="brand/logo-ar.png" alt="سند" width="51" height="22">
+      <img class="word en" src="brand/logo-en.png" alt="Sanad" width="67" height="22">
+    </a>
+    <nav aria-label="Footer">
+      <a href="features.html"><span class="ar" lang="ar">كل المميزات</span><span class="en" lang="en">All features</span></a>
+      <a href="privacy.html"><span class="ar" lang="ar">سياسة الخصوصية</span><span class="en" lang="en">Privacy Policy</span></a>
+      <a href="terms.html"><span class="ar" lang="ar">شروط الاستخدام</span><span class="en" lang="en">Terms of Service</span></a>
+      <a href="mailto:contact@sanad-pos.com" data-track="EmailClick">contact@sanad-pos.com</a>
+      <a href="https://wa.me/201119638778" data-wa data-place="footer" target="_blank" rel="noopener"><span class="ar" lang="ar">واتساب</span><span class="en" lang="en">WhatsApp</span></a>
+      <a href="https://www.facebook.com/Sanadpos.eg" data-track="FacebookClick" target="_blank" rel="noopener">Facebook</a>
+      <a href="https://www.instagram.com/sanadpos.eg/" data-track="InstagramClick" target="_blank" rel="noopener">Instagram</a>
+    </nav>
+    <span>© 2026 Sanad-POS</span>
+  </div>
+</footer>
+
+<div class="sticky-wa">
+  <a class="btn primary" href="https://wa.me/201119638778" data-wa data-place="features_sticky" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19z"/><path d="M9 10h6M9 13h4"/></svg><span class="ar" lang="ar">كلمنا على واتساب</span><span class="en" lang="en">Message us on WhatsApp</span></a>
+</div>
+
+<script>
+/* قياس الأحداث + رسالة واتساب جاهزة بمصدر الإعلان */
+(function () {
+  var NUM = '201119638778';
+
+  function safe(fn) { try { fn(); } catch (e) {} }
+  function fb(kind, name, params) { safe(function () { if (window.fbq) fbq(kind, name, params || {}); }); }
+  function cl(name) { safe(function () { if (window.clarity) clarity('event', name); }); }
+  function isEn() { return document.documentElement.getAttribute('data-lang') === 'en'; }
+
+  // مصدر الزيارة من روابط الإعلان (utm_source / utm_content أو utm_campaign)
+  var ref = '';
+  safe(function () {
+    var p = new URLSearchParams(location.search);
+    var parts = [p.get('utm_source'), p.get('utm_content') || p.get('utm_campaign')];
+    ref = parts.filter(Boolean).join('_').toLowerCase().replace(/[^a-z0-9_-]/g, '').slice(0, 30);
+  });
+  safe(function () { if (window.clarity && ref) clarity('set', 'ad_ref', ref); });
+  safe(function () { if (window.clarity) clarity('set', 'lang', document.documentElement.lang); });
+
+  function waUrl() {
+    var en = isEn();
+    var text;
+    if (ref) text = en ? "Hi, I saw the Sanad ad and I'd like to know more" : 'أهلاً، شفت إعلان سند وعايز أعرف أكتر';
+    else text = en ? "Hi, I'd like to know more about Sanad" : 'أهلاً، عايز أعرف أكتر عن سند';
+    if (ref) text += ' [' + ref + ']';
+    return 'https://wa.me/' + NUM + '?text=' + encodeURIComponent(text);
+  }
+
+  document.addEventListener('click', function (e) {
+    var a = e.target && e.target.closest ? e.target.closest('a') : null;
+    if (!a) return;
+
+    if (a.hasAttribute('data-wa')) {
+      var place = a.getAttribute('data-place') || 'unknown';
+      a.setAttribute('href', waUrl());
+      fb('track', 'Contact', { content_name: 'whatsapp_' + place });
+      cl('whatsapp_click');
+      safe(function () { if (window.clarity) clarity('set', 'wa_place', place); });
+      return;
+    }
+    var t = a.getAttribute('data-track');
+    if (t) { fb('trackCustom', t); cl(t); }
+  }, true);
+
+  // أقسام اتشافت (مرة واحدة لكل قسم)
+  if ('IntersectionObserver' in window) {
+    var seen = {};
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (!en.isIntersecting) return;
+        var id = en.target.id;
+        if (seen[id]) return;
+        seen[id] = 1;
+        fb('track', 'ViewContent', { content_name: 'features_' + id });
+        cl('saw_features_' + id);
+        io.unobserve(en.target);
+      });
+    }, { threshold: 0.3 });
+    ['sell', 'offline', 'credit', 'wholesale', 'returns', 'stock', 'branches', 'suppliers', 'money', 'offers', 'customers', 'team', 'reports', 'receipts', 'security', 'contact'].forEach(function (id) {
+      var el = document.getElementById(id);
+      if (el) io.observe(el);
+    });
+  }
+})();
+</script>
+
+</body>
+</html>
